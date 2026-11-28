@@ -1,0 +1,155 @@
+[
+  {
+    "year": 2010,
+    "tournaments": 7,
+    "topSpecies": [
+      "groudon",
+      "kyogre",
+      "dialga"
+    ]
+  },
+  {
+    "year": 2011,
+    "tournaments": 7,
+    "topSpecies": [
+      "thundurus",
+      "tornadus",
+      "scrafty"
+    ]
+  },
+  {
+    "year": 2012,
+    "tournaments": 9,
+    "topSpecies": [
+      "cresselia",
+      "tyranitar",
+      "thundurus"
+    ]
+  },
+  {
+    "year": 2013,
+    "tournaments": 6,
+    "topSpecies": [
+      "cresselia",
+      "tyranitar",
+      "amoonguss"
+    ]
+  },
+  {
+    "year": 2014,
+    "tournaments": 6,
+    "topSpecies": [
+      "garchomp",
+      "mawile-mega",
+      "aegislash"
+    ]
+  },
+  {
+    "year": 2015,
+    "tournaments": 13,
+    "topSpecies": [
+      "landorus-therian",
+      "heatran",
+      "kangaskhan-mega"
+    ]
+  },
+  {
+    "year": 2016,
+    "tournaments": 23,
+    "topSpecies": [
+      "groudon-primal",
+      "kangaskhan-mega",
+      "xerneas"
+    ]
+  },
+  {
+    "year": 2017,
+    "tournaments": 71,
+    "topSpecies": [
+      "arcanine",
+      "tapu-koko",
+      "garchomp"
+    ]
+  },
+  {
+    "year": 2018,
+    "tournaments": 65,
+    "topSpecies": [
+      "landorus-therian",
+      "incineroar",
+      "tapu-koko"
+    ]
+  },
+  {
+    "year": 2019,
+    "tournaments": 33,
+    "topSpecies": [
+      "incineroar",
+      "groudon-primal",
+      "xerneas"
+    ]
+  },
+  {
+    "year": 2020,
+    "tournaments": 8,
+    "topSpecies": [
+      "togekiss",
+      "arcanine",
+      "excadrill"
+    ]
+  },
+  {
+    "year": 2021,
+    "tournaments": 2,
+    "topSpecies": [
+      "incineroar",
+      "dragapult",
+      "togekiss"
+    ]
+  },
+  {
+    "year": 2022,
+    "tournaments": 18,
+    "topSpecies": [
+      "incineroar",
+      "zacian-crowned",
+      "kyogre"
+    ]
+  },
+  {
+    "year": 2023,
+    "tournaments": 36,
+    "topSpecies": [
+      "kingambit",
+      "flutter-mane",
+      "basculegion"
+    ]
+  },
+  {
+    "year": 2024,
+    "tournaments": 33,
+    "topSpecies": [
+      "flutter-mane",
+      "rillaboom",
+      "amoonguss"
+    ]
+  },
+  {
+    "year": 2025,
+    "tournaments": 32,
+    "topSpecies": [
+      "incineroar",
+      "urshifu-rapid-strike",
+      "flutter-mane"
+    ]
+  },
+  {
+    "year": 2026,
+    "tournaments": 31,
+    "topSpecies": [
+      "incineroar",
+      "gholdengo",
+      "sneasler"
+    ]
+  }
+]

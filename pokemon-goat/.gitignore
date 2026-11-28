@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# Raw API snapshots can be large and fall under each source's terms of use.
+# The manifests (url, timestamp, sha256) ARE tracked so the dataset is auditable.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Synthetic demo output is not a result; real results are published deliberately.
+results/demo_*

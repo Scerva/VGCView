@@ -1,0 +1,622 @@
+[
+  {
+    "era": "m-a",
+    "depth": 28.569759956153266,
+    "top_species": [
+      "kingambit",
+      "basculegion",
+      "garchomp",
+      "charizard",
+      "sneasler",
+      "floette-eternal",
+      "incineroar",
+      "sinistcha",
+      "whimsicott",
+      "froslass"
+    ],
+    "n_matches": 2616,
+    "n_appearances": 2616,
+    "n_species": 83,
+    "n_events": 0
+  },
+  {
+    "era": "m-b",
+    "depth": 27.13262406387163,
+    "top_species": [
+      "kingambit",
+      "basculegion",
+      "charizard",
+      "garchomp",
+      "sneasler",
+      "floette-eternal",
+      "sylveon",
+      "whimsicott",
+      "incineroar",
+      "venusaur"
+    ],
+    "n_matches": 342,
+    "n_appearances": 342,
+    "n_species": 47,
+    "n_events": 0
+  },
+  {
+    "era": "m-c",
+    "depth": 40.40861326529849,
+    "top_species": [
+      "rillaboom",
+      "sneasler",
+      "incineroar",
+      "kingambit",
+      "garchomp",
+      "raichu",
+      "charizard",
+      "basculegion",
+      "gholdengo",
+      "archaludon"
+    ],
+    "n_matches": 5502,
+    "n_appearances": 5502,
+    "n_species": 111,
+    "n_events": 0
+  },
+  {
+    "era": "moon",
+    "depth": 27.352996458008043,
+    "top_species": [
+      "incineroar",
+      "xerneas",
+      "kyogre",
+      "amoonguss",
+      "groudon",
+      "tapu-koko",
+      "lunala",
+      "toxicroak",
+      "tsareena",
+      "venusaur"
+    ],
+    "n_matches": 384,
+    "n_appearances": 384,
+    "n_species": 45,
+    "n_events": 0
+  },
+  {
+    "era": "sun",
+    "depth": 26.375302383722197,
+    "top_species": [
+      "incineroar",
+      "xerneas",
+      "kyogre",
+      "kartana",
+      "amoonguss",
+      "groudon",
+      "lunala",
+      "tapu-koko",
+      "tapu-lele",
+      "yveltal"
+    ],
+    "n_matches": 576,
+    "n_appearances": 576,
+    "n_species": 71,
+    "n_events": 0
+  },
+  {
+    "era": "sva",
+    "depth": 34.37006608097135,
+    "top_species": [
+      "gholdengo",
+      "meowscarada",
+      "amoonguss",
+      "kingambit",
+      "dondozo",
+      "pelipper",
+      "tauros-paldea-aqua",
+      "dragonite",
+      "pawmot",
+      "palafin"
+    ],
+    "n_matches": 456,
+    "n_appearances": 456,
+    "n_species": 60,
+    "n_events": 0
+  },
+  {
+    "era": "svb",
+    "depth": 33.9898463280811,
+    "top_species": [
+      "flutter-mane",
+      "iron-bundle",
+      "iron-hands",
+      "great-tusk",
+      "arcanine",
+      "amoonguss",
+      "dragonite",
+      "gholdengo",
+      "kingambit",
+      "roaring-moon"
+    ],
+    "n_matches": 2087,
+    "n_appearances": 2087,
+    "n_species": 80,
+    "n_events": 0
+  },
+  {
+    "era": "svc",
+    "depth": 31.414393822442925,
+    "top_species": [
+      "flutter-mane",
+      "amoonguss",
+      "ting-lu",
+      "iron-hands",
+      "iron-bundle",
+      "arcanine",
+      "chi-yu",
+      "chien-pao",
+      "dragonite",
+      "gyarados"
+    ],
+    "n_matches": 3138,
+    "n_appearances": 3138,
+    "n_species": 91,
+    "n_events": 0
+  },
+  {
+    "era": "svd",
+    "depth": 25.768710070476562,
+    "top_species": [
+      "flutter-mane",
+      "iron-hands",
+      "urshifu-rapid-strike",
+      "amoonguss",
+      "chien-pao",
+      "landorus-therian",
+      "tornadus",
+      "heatran",
+      "rillaboom",
+      "chi-yu"
+    ],
+    "n_matches": 1200,
+    "n_appearances": 1200,
+    "n_species": 71,
+    "n_events": 0
+  },
+  {
+    "era": "sve",
+    "depth": 31.93221680536488,
+    "top_species": [
+      "flutter-mane",
+      "urshifu-rapid-strike",
+      "iron-hands",
+      "rillaboom",
+      "landorus-therian",
+      "tornadus",
+      "heatran",
+      "arcanine-hisui",
+      "ogerpon-wellspring",
+      "ogerpon-hearthflame"
+    ],
+    "n_matches": 2069,
+    "n_appearances": 2069,
+    "n_species": 84,
+    "n_events": 0
+  },
+  {
+    "era": "svf",
+    "depth": 37.13597065920052,
+    "top_species": [
+      "incineroar",
+      "flutter-mane",
+      "urshifu-rapid-strike",
+      "raging-bolt",
+      "ogerpon-wellspring",
+      "tornadus",
+      "amoonguss",
+      "landorus",
+      "rillaboom",
+      "ogerpon-hearthflame"
+    ],
+    "n_matches": 8754,
+    "n_appearances": 8754,
+    "n_species": 129,
+    "n_events": 0
+  },
+  {
+    "era": "svg",
+    "depth": 44.66951165818137,
+    "top_species": [
+      "urshifu-rapid-strike",
+      "incineroar",
+      "rillaboom",
+      "raging-bolt",
+      "amoonguss",
+      "flutter-mane",
+      "calyrex-ice",
+      "calyrex-shadow",
+      "chi-yu",
+      "farigiraf"
+    ],
+    "n_matches": 7836,
+    "n_appearances": 7836,
+    "n_species": 153,
+    "n_events": 0
+  },
+  {
+    "era": "svh",
+    "depth": 41.3718403809631,
+    "top_species": [
+      "incineroar",
+      "gholdengo",
+      "sneasler",
+      "rillaboom",
+      "dragonite",
+      "ursaluna-bloodmoon",
+      "archaludon",
+      "amoonguss",
+      "kingambit",
+      "annihilape"
+    ],
+    "n_matches": 10943,
+    "n_appearances": 10943,
+    "n_species": 158,
+    "n_events": 0
+  },
+  {
+    "era": "svi",
+    "depth": 36.84024763150523,
+    "top_species": [
+      "incineroar",
+      "miraidon",
+      "calyrex-shadow",
+      "zamazenta",
+      "urshifu-rapid-strike",
+      "rillaboom",
+      "calyrex-ice",
+      "amoonguss",
+      "raging-bolt",
+      "chien-pao"
+    ],
+    "n_matches": 6509,
+    "n_appearances": 6509,
+    "n_species": 108,
+    "n_events": 0
+  },
+  {
+    "era": "swsh2",
+    "depth": 44.32464620403556,
+    "top_species": [
+      "togekiss",
+      "arcanine",
+      "excadrill",
+      "dragapult",
+      "whimsicott",
+      "duraludon",
+      "tyranitar",
+      "rhyperior",
+      "conkeldurr",
+      "gyarados"
+    ],
+    "n_matches": 2016,
+    "n_appearances": 2016,
+    "n_species": 119,
+    "n_events": 0
+  },
+  {
+    "era": "swsh3",
+    "depth": 34.54678904556386,
+    "top_species": [
+      "rotom-wash",
+      "togekiss",
+      "tyranitar",
+      "dusclops",
+      "mimikyu",
+      "incineroar",
+      "conkeldurr",
+      "dragapult",
+      "aegislash",
+      "excadrill"
+    ],
+    "n_matches": 96,
+    "n_appearances": 96,
+    "n_species": 42,
+    "n_events": 0
+  },
+  {
+    "era": "swsh5",
+    "depth": 19.821984155946414,
+    "top_species": [
+      "incineroar",
+      "dragapult",
+      "togekiss",
+      "rillaboom",
+      "porygon2",
+      "primarina",
+      "urshifu",
+      "ferrothorn",
+      "amoonguss",
+      "excadrill"
+    ],
+    "n_matches": 96,
+    "n_appearances": 96,
+    "n_species": 32,
+    "n_events": 0
+  },
+  {
+    "era": "swsh7",
+    "depth": 29.157523468052684,
+    "top_species": [
+      "urshifu",
+      "rillaboom",
+      "regieleki",
+      "landorus-therian",
+      "moltres-galar",
+      "incineroar",
+      "torkoal",
+      "venusaur",
+      "grimmsnarl",
+      "glastrier"
+    ],
+    "n_matches": 90,
+    "n_appearances": 90,
+    "n_species": 37,
+    "n_events": 0
+  },
+  {
+    "era": "swsh8",
+    "depth": 29.714065210706817,
+    "top_species": [
+      "incineroar",
+      "venusaur",
+      "grimmsnarl",
+      "charizard",
+      "groudon",
+      "umbreon",
+      "regieleki",
+      "zacian-crowned",
+      "landorus-therian",
+      "urshifu"
+    ],
+    "n_matches": 96,
+    "n_appearances": 96,
+    "n_species": 41,
+    "n_events": 0
+  },
+  {
+    "era": "swsh9",
+    "depth": 23.43237957002781,
+    "top_species": [
+      "incineroar",
+      "landorus-therian",
+      "regieleki",
+      "moltres-galar",
+      "registeel",
+      "tapu-fini",
+      "grimmsnarl",
+      "urshifu",
+      "torkoal",
+      "venusaur"
+    ],
+    "n_matches": 90,
+    "n_appearances": 90,
+    "n_species": 32,
+    "n_events": 0
+  },
+  {
+    "era": "ultra",
+    "depth": 31.98283041969728,
+    "top_species": [
+      "incineroar",
+      "groudon-primal",
+      "xerneas",
+      "tapu-fini",
+      "rayquaza-mega",
+      "tapu-koko",
+      "salamence-mega",
+      "kyogre-primal",
+      "amoonguss",
+      "tapu-lele"
+    ],
+    "n_matches": 2436,
+    "n_appearances": 2436,
+    "n_species": 112,
+    "n_events": 0
+  },
+  {
+    "era": "vgc10",
+    "depth": 16.730003620497065,
+    "top_species": [
+      "groudon",
+      "kyogre",
+      "dialga",
+      "cresselia",
+      "ludicolo",
+      "tyranitar",
+      "palkia",
+      "abomasnow",
+      "hariyama",
+      "togekiss"
+    ],
+    "n_matches": 48,
+    "n_appearances": 48,
+    "n_species": 22,
+    "n_events": 0
+  },
+  {
+    "era": "vgc11",
+    "depth": 15.783068616591846,
+    "top_species": [
+      "thundurus",
+      "tornadus",
+      "scrafty",
+      "terrakion",
+      "krookodile",
+      "haxorus",
+      "conkeldurr",
+      "amoonguss",
+      "jellicent",
+      "eelektross"
+    ],
+    "n_matches": 48,
+    "n_appearances": 48,
+    "n_species": 20,
+    "n_events": 0
+  },
+  {
+    "era": "vgc12",
+    "depth": 17.02538723527236,
+    "top_species": [
+      "cresselia",
+      "tyranitar",
+      "thundurus",
+      "hitmontop",
+      "metagross",
+      "garchomp",
+      "hydreigon",
+      "latios",
+      "rotom-wash",
+      "salamence"
+    ],
+    "n_matches": 48,
+    "n_appearances": 48,
+    "n_species": 22,
+    "n_events": 0
+  },
+  {
+    "era": "vgc13",
+    "depth": 34.54099943328075,
+    "top_species": [
+      "cresselia",
+      "tyranitar",
+      "amoonguss",
+      "thundurus",
+      "heatran",
+      "volcarona",
+      "latios",
+      "hitmontop",
+      "hydreigon",
+      "landorus-therian"
+    ],
+    "n_matches": 556,
+    "n_appearances": 556,
+    "n_species": 65,
+    "n_events": 0
+  },
+  {
+    "era": "vgc14",
+    "depth": 47.45989187634201,
+    "top_species": [
+      "garchomp",
+      "mawile-mega",
+      "aegislash",
+      "talonflame",
+      "rotom-heat",
+      "kangaskhan-mega",
+      "salamence",
+      "hydreigon",
+      "tyranitar",
+      "gyarados-mega"
+    ],
+    "n_matches": 660,
+    "n_appearances": 660,
+    "n_species": 94,
+    "n_events": 0
+  },
+  {
+    "era": "vgc15",
+    "depth": 43.279206140740946,
+    "top_species": [
+      "landorus-therian",
+      "heatran",
+      "kangaskhan-mega",
+      "thundurus",
+      "amoonguss",
+      "aegislash",
+      "cresselia",
+      "sylveon",
+      "rotom-wash",
+      "terrakion"
+    ],
+    "n_matches": 1374,
+    "n_appearances": 1374,
+    "n_species": 122,
+    "n_events": 0
+  },
+  {
+    "era": "vgc16",
+    "depth": 25.92202738530658,
+    "top_species": [
+      "groudon-primal",
+      "kangaskhan-mega",
+      "xerneas",
+      "salamence-mega",
+      "smeargle",
+      "kyogre-primal",
+      "thundurus",
+      "bronzong",
+      "cresselia",
+      "talonflame"
+    ],
+    "n_matches": 1692,
+    "n_appearances": 1692,
+    "n_species": 93,
+    "n_events": 0
+  },
+  {
+    "era": "vgc17",
+    "depth": 33.012718322114935,
+    "top_species": [
+      "arcanine",
+      "tapu-koko",
+      "garchomp",
+      "porygon2",
+      "kartana",
+      "tapu-lele",
+      "tapu-fini",
+      "celesteela",
+      "snorlax",
+      "muk-alola"
+    ],
+    "n_matches": 4572,
+    "n_appearances": 4572,
+    "n_species": 104,
+    "n_events": 0
+  },
+  {
+    "era": "vgc18",
+    "depth": 48.797806231523396,
+    "top_species": [
+      "landorus-therian",
+      "incineroar",
+      "tapu-koko",
+      "tapu-fini",
+      "metagross-mega",
+      "snorlax",
+      "tapu-lele",
+      "amoonguss",
+      "kartana",
+      "charizard-mega-y"
+    ],
+    "n_matches": 3264,
+    "n_appearances": 3264,
+    "n_species": 160,
+    "n_events": 0
+  },
+  {
+    "era": "vgc22",
+    "depth": 29.594048109719164,
+    "top_species": [
+      "incineroar",
+      "zacian-crowned",
+      "kyogre",
+      "thundurus",
+      "grimmsnarl",
+      "rillaboom",
+      "groudon",
+      "gastrodon",
+      "calyrex-shadow",
+      "regieleki"
+    ],
+    "n_matches": 4319,
+    "n_appearances": 4319,
+    "n_species": 113,
+    "n_events": 0
+  }
+]

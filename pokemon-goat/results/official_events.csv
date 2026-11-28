@@ -1,0 +1,394 @@
+tournament_id,name,format,era,tier,players,weight,n_standings,n_full_teams
+1,Regional Liverpool,vgc16,vgc16,regional,100,2.21116068943773,8,0
+10,Special Event Treviso,vgc17,vgc17,special,74,2.068561364525362,8,0
+100,Special Event CL,vgc18,vgc18,special,80,2.1054343406821974,8,0
+101,Special Event EC,vgc18,vgc18,special,18,1.410716729806458,4,0
+102,Special Event PY,vgc18,vgc18,special,22,1.5022536306304612,4,0
+103,Special Event CR,vgc18,vgc18,special,37,1.7428120222383336,8,0
+104,Special Event CO,vgc18,vgc18,special,32,1.6752195402099797,8,0
+105,Special Event AR,vgc18,vgc18,special,22,1.5022536306304612,4,0
+106,Special Event PE,vgc18,vgc18,special,70,2.0423020680339925,8,0
+107,Special Event CL,vgc18,vgc18,special,126,2.3209092847677737,8,0
+108,Special Event AR,vgc18,vgc18,special,24,1.542202779354813,8,0
+109,Special Event UY,vgc18,vgc18,special,26,1.579075755511648,8,0
+11,Grand Open Milan,vgc17,vgc17,online,110,1.1281967620196571,8,1
+110,German Nationals 2016,vgc16,vgc16,online,256,1.3293151128821719,32,0
+111,Italian Nationals 2016,vgc16,vgc16,online,292,1.360720086988737,32,0
+112,UK Nationals 2016,vgc16,vgc16,online,315,1.3788232479280271,32,0
+113,US Nationals 2016,vgc16,vgc16,online,396,1.4334885322790845,34,1
+114,"NAIC 2018, Columbus",vgc18,vgc18,international,334,4.178431579950481,32,8
+115,"Regional Philadelphia, PA",sun,sun,regional,185,2.503719150065274,8,0
+116,"Regional Memphis, TN",sun,sun,regional,90,2.161207964123379,8,0
+117,"Regional Portland, OR",sun,sun,regional,127,2.3246670470231297,8,0
+118,"Regional Roanoke, VA",sun,sun,regional,126,2.3209092847677737,8,0
+119,"Regional Anaheim, CA",sun,sun,regional,153,2.4132656012720917,8,0
+120,"Regional Dallas, TX",moon,moon,regional,174,2.474512133155599,8,0
+121,"Regional Collinsville, IL",moon,moon,regional,111,2.260690523528288,8,0
+122,"Regional Toronto, ON",moon,moon,regional,84,2.1285285572468635,8,1
+123,"Regional Greensboro, NC",moon,moon,regional,96,2.1917999853510257,8,0
+125,"Regional Daytona, FL",ultra,ultra,regional,69,2.035506035910068,8,0
+126,"Regional Hartford, CT",ultra,ultra,regional,104,2.2297693286487412,8,0
+127,"Regional Santa Clara, CA",ultra,ultra,regional,104,2.2297693286487412,8,0
+128,"Regional Madison, WI",ultra,ultra,regional,126,2.3209092847677737,8,0
+129,Regional Offenbach,sun,sun,regional,236,2.6198144961628524,16,1
+13,Regional Birmingham,vgc17,vgc17,regional,129,2.332095292431876,8,0
+130,Regional Harrogate,sun,sun,regional,132,2.3430260836072434,8,1
+131,Regional Bristol,ultra,ultra,regional,65,2.007314832641855,8,1
+132,Dreamhack Valencia,vgc18,vgc18,online,158,1.2142870017776186,8,0
+133,Special Event Lille,sun,sun,special,119,2.2937458521435827,8,1
+134,Special Event Cannes,moon,moon,special,105,2.2343107108165636,8,0
+135,Regional Adelaide,vgc16,vgc16,regional,71,2.0490030476367256,8,0
+136,Regional Sydney,vgc16,vgc16,regional,176,2.4799566489207105,8,0
+137,Regional Brisbane,vgc16,vgc16,regional,157,2.425551203424179,8,0
+138,Regional Melbourne,vgc16,vgc16,regional,185,2.503719150065274,8,0
+139,Regional Perth,vgc16,vgc16,regional,125,2.31712181657376,8,0
+14,Special Event Madrid,vgc17,vgc17,special,187,2.508843393900473,8,0
+140,Australian Nationals 2016,vgc16,vgc16,online,267,1.3393551242433326,16,0
+141,Regional Sydney,vgc17,vgc17,regional,66,2.014519663622914,8,0
+142,Regional Auckland,vgc17,vgc17,regional,27,1.5964999386645369,7,0
+143,Regional Perth,vgc17,vgc17,regional,49,1.8742980717866888,8,0
+144,Regional Brisbane,vgc17,vgc17,regional,57,1.945407911637261,8,1
+145,Regional Perth,vgc18,vgc18,regional,51,1.893089195186345,8,0
+147,Regional Melbourne,vgc18,vgc18,regional,68,2.0286122158010107,8,1
+148,Special Event Auckland,vgc18,vgc18,special,19,1.4352919745411579,8,0
+149,2015 German Nationals,vgc15,vgc15,online,418,1.446408904958425,39,2
+15,Regional Liverpool,vgc17,vgc17,regional,160,2.434562984431247,8,1
+150,2015 UK Nationals,vgc15,vgc15,online,425,1.450377972818209,38,3
+151,2015 Italy Nationals,vgc15,vgc15,online,431,1.4537284626195754,39,1
+152,Regional Sutton Coldfield,vgc15,vgc15,regional,153,2.4132656012720917,8,1
+153,Regional Rome,vgc15,vgc15,regional,100,2.21116068943773,8,0
+154,ECC 2015 VG Regionals,vgc15,vgc15,regional,102,2.220555347920802,8,2
+155,Special Event Hong Kong,vgc18,vgc18,special,63,1.9925717545912538,8,0
+156,Special Event MY,vgc18,vgc18,special,55,1.9285952310964127,8,0
+157,Special Event Taiwan,vgc18,vgc18,special,80,2.1054343406821974,8,0
+158,Regional Hong Kong,vgc18,vgc18,regional,53,1.9111710479435238,8,0
+159,Regional Taiwan,vgc18,vgc18,regional,82,2.1171205842178957,8,0
+16,Regional Bremen,vgc17,vgc17,regional,164,2.446320929887386,8,0
+160,Regional Subang Jaya,vgc18,vgc18,regional,52,1.902215418384688,8,1
+161,Special Event Singapore,vgc18,vgc18,special,46,1.8446528090367214,8,1
+162,Special Event Singapore,vgc17,vgc17,special,40,1.7792177996926244,8,0
+163,Regional Brisbane,vgc15,vgc15,regional,106,2.2388094502687244,8,0
+164,Australian Nationals 2014,vgc14,vgc14,online,442,1.459751905145466,32,0
+165,Regional Sydney,vgc15,vgc15,regional,180,2.4906635130648973,8,0
+166,Regional Perth,vgc15,vgc15,regional,115,2.2775032040691365,8,0
+167,Regional Melbourne,vgc15,vgc15,regional,225,2.597044619392874,16,0
+168,Regional Adelaide,vgc15,vgc15,regional,68,2.0286122158010107,8,0
+169,Australian Nationals 2015,vgc15,vgc15,online,321,1.3833291384315614,16,0
+17,Special Event Bilbao,vgc17,vgc17,special,196,2.5312475279132753,8,0
+170,Special Event Guatemala,vgc17,vgc17,special,19,1.4352919745411579,4,0
+171,Special Event San José,vgc17,vgc17,special,37,1.7428120222383336,8,0
+172,Regional Santiago,vgc17,vgc17,regional,67,2.021617752433208,8,0
+173,Regional Mexico,vgc17,vgc17,regional,131,2.339410125073731,8,0
+175,Special Event Mexico,vgc18,vgc18,special,102,2.220555347920802,8,0
+176,Special Event Chile,vgc18,vgc18,special,34,1.703410743478192,8,0
+177,Special Event Guatemale,vgc18,vgc18,special,32,1.6752195402099797,8,0
+178,Special Event Trujillo,vgc18,vgc18,special,19,1.4352919745411579,8,0
+179,Special Event Cancun,vgc18,vgc18,special,32,1.6752195402099797,8,0
+18,Special Event Torino,vgc17,vgc17,special,145,2.3877068894151408,8,1
+180,Regional Santiago,vgc18,vgc18,regional,88,2.1505605874676594,8,0
+181,Special Event Chile,vgc18,vgc18,special,25,1.5609939027544693,8,0
+182,Special Event El Salvador,vgc18,vgc18,special,31,1.6604764621593784,8,0
+183,Special Event Guatemala,vgc18,vgc18,special,18,1.410716729806458,8,0
+184,Special Event El Salvador,vgc18,vgc18,special,22,1.5022536306304612,8,0
+185,Korean Nationals 2017,vgc17,vgc17,online,120,1.1488609550394302,32,0
+187,Korean Nationals 2018,vgc18,vgc18,online,120,1.1488609550394302,32,0
+188,Korean Autumn League 2017,vgc16,vgc16,online,81,1.05565654606225,16,0
+189,Korean Winter League 2017,vgc17,vgc17,online,180,1.2453317565324487,16,0
+19,EUIC 2017,vgc17,vgc17,international,456,4.401616089908683,32,10
+190,Korean Spring League 2017,vgc17,vgc17,online,181,1.2466516282776274,16,0
+191,Korean Autumn League 2018,vgc17,vgc17,online,180,1.2453317565324487,16,0
+192,Korean Winter League 2018,vgc18,vgc18,online,121,1.1508326214432332,16,0
+193,Korean Spring League 2018,vgc18,vgc18,online,131,1.1697050625368655,16,0
+194,World Championships 2018,vgc18,vgc18,worlds,75,4.149814629340419,17,10
+195,Regional Bochum,swsh2,swsh2,regional,401,2.8729735412253388,128,6
+196,Nashville Open,vgc18,vgc18,online,371,1.4179072212485746,8,1
+197,LAIC 2018,sun,sun,international,89,3.233870778675571,8,8
+198,"OCIC 2019, Melbourne",moon,moon,online,114,1.136677510153934,8,8
+199,"EUIC 2019, Berlin",ultra,ultra,international,420,4.342648951567053,32,9
+2,Regional Dortmund,vgc16,vgc16,regional,129,2.332095292431876,8,1
+20,"OCIC 2017, Melbourne",vgc17,vgc17,online,260,1.333014894773242,32,9
+200,"NAIC 2019, Columbus",ultra,ultra,international,265,4.012682064058679,64,10
+201,World Championships 2019,ultra,ultra,worlds,78,4.186911821984606,78,11
+202,Special Event Bolzano,moon,moon,special,120,2.2977219100788604,8,1
+203,Regional Jönköping,ultra,ultra,regional,29,1.6295552672798317,8,1
+204,Regional Brisbane,sun,sun,regional,50,1.8837857527400061,8,0
+205,Regional Perth,moon,moon,regional,37,1.7428120222383336,8,0
+206,Regional Sydney,ultra,ultra,regional,51,1.893089195186345,8,0
+207,Regional Hong Kong,ultra,ultra,regional,65,2.007314832641855,8,0
+208,Regional Santiago,ultra,ultra,regional,53,1.9111710479435238,8,1
+209,LAIC 2019,ultra,ultra,international,93,3.265122152202896,8,8
+21,"LAIC 2017, São Paulo",vgc17,vgc17,international,186,3.7594321839133307,8,8
+210,"OCIC 2020, Melbourne",swsh2,swsh2,online,288,1.357427167569457,64,3
+213,Regional Sheffield,ultra,ultra,regional,122,2.305576384863173,8,1
+214,Regional Cologne,ultra,ultra,regional,233,2.613711073095568,32,0
+215,Special Event Paris,ultra,ultra,special,102,2.220555347920802,8,0
+216,Regional Malmö,swsh3,swsh3,regional,156,2.422509210782793,8,0
+219,"Regional Atlantic City, NJ",ultra,ultra,regional,120,2.2977219100788604,8,0
+220,"Regional Knoxville, TN",ultra,ultra,regional,68,2.0286122158010107,8,0
+221,"Regional Richmond, VA",ultra,ultra,regional,99,2.2063933642185645,8,0
+222,"Regional Portland, OR",ultra,ultra,regional,87,2.1451468323350573,8,0
+223,"Regional Daytona Beach, FL",ultra,ultra,regional,35,1.71690775520485,8,0
+224,"Regional San Diego, CA",ultra,ultra,regional,80,2.1054343406821974,16,0
+225,"Regional Dallas, TX",swsh2,swsh2,regional,550,3.0240293490118435,128,8
+226,"Regional Collinsville, IL",swsh2,swsh2,regional,369,2.8332316209780473,16,0
+234,Regional Brisbane,ultra,ultra,regional,40,1.7792177996926244,8,1
+235,Regional Kuala Lumpur,ultra,ultra,regional,50,1.8837857527400061,8,1
+236,Regional Perth,swsh3,swsh3,regional,67,2.021617752433208,8,0
+238,Regional Kuala Lumpur,ultra,ultra,regional,43,1.8130515399031815,8,1
+24,Regional Sindelfingen,vgc18,vgc18,regional,125,2.31712181657376,8,1
+240,Japan Nationals 2010,vgc10,vgc10,online,32,0.8376097701049898,8,0
+246,Korea Nationals 2011,vgc11,vgc11,online,32,0.8376097701049898,4,0
+25,Regional Sheffield,vgc18,vgc18,regional,131,2.339410125073731,8,1
+253,Japan Nationals 2012,vgc12,vgc12,online,32,0.8376097701049898,2,0
+254,Korea Nationals 2012,vgc12,vgc12,online,32,0.8376097701049898,4,0
+26,Special Event Prague,vgc18,vgc18,special,105,2.2343107108165636,8,0
+261,Korea Nationals 2013,vgc13,vgc13,online,32,0.8376097701049898,7,0
+262,Italy Nationals 2013,vgc13,vgc13,online,300,1.3671731671631793,16,1
+263,German Nationals 2013,vgc13,vgc13,online,215,1.2876808164036375,16,0
+264,UK Nationals 2013,vgc13,vgc13,online,333,1.392094364335771,16,2
+265,US Nationals 2013,vgc13,vgc13,online,410,1.4417908127260803,32,0
+266,US Nationals 2014,vgc14,vgc14,online,500,1.4892260107051076,46,0
+267,German Nationals 2014,vgc14,vgc14,online,403,1.4376756371507406,16,1
+269,UK Nationals 2014,vgc14,vgc14,online,437,1.457032737292845,16,1
+27,Dreamhack France,vgc18,vgc18,online,42,0.9010184902627867,8,0
+270,Italy Nationals 2014,vgc14,vgc14,online,295,1.363160408082196,16,1
+271,South African Nationals 2016,vgc16,vgc16,online,22,0.7511268153152306,8,0
+272,D.C. Open,ultra,ultra,online,300,1.3671731671631793,16,1
+273,Melbourne Open,ultra,ultra,online,60,0.9847849752272952,8,0
+274,Melbourne Open,sun,sun,online,41,0.8953816157016053,8,0
+276,Regional Brisbane,vgc22,vgc22,regional,71,2.0490030476367256,8,2
+278,Regional Liverpool,vgc22,vgc22,regional,185,2.503719150065274,8,0
+279,"EUIC 2022, Frankfurt",vgc22,vgc22,international,290,4.0772378557823625,64,0
+28,"OCIC 2018, Sydney",vgc18,vgc18,online,212,1.284330326602271,30,9
+280,"Regional Indianapolis, IN",vgc22,vgc22,regional,260,2.666029789546484,64,0
+281,Special Event Bilbao,vgc22,vgc22,special,206,2.5549708009715597,64,0
+282,"Regional Secaucus, NJ",vgc22,vgc22,regional,138,2.364166817351404,32,0
+283,Regional Lille,vgc22,vgc22,regional,126,2.3209092847677737,32,0
+284,Regional Perth,vgc22,vgc22,regional,57,1.945407911637261,16,0
+285,Regional Vancouver,vgc22,vgc22,regional,117,2.2856933561820374,32,0
+286,Regional Bremen,vgc22,vgc22,regional,135,2.353713044865084,32,0
+287,Special Event Milan,vgc22,vgc22,special,280,2.7014046875793145,64,0
+288,Regional Melbourne,vgc22,vgc22,regional,87,2.1451468323350573,16,0
+289,"Regional Milwaukee, WI",vgc22,vgc22,regional,180,2.4906635130648973,32,0
+29,"LAIC 2018, São Paulo",vgc18,vgc18,international,134,3.525265717783582,21,9
+290,"NAIC 2022, Columbus",vgc22,vgc22,international,318,4.143260361367224,64,0
+291,Regional Santiago,vgc22,vgc22,regional,54,1.919962344716837,16,0
+292,Special Event Taichung,vgc22,vgc22,special,123,2.3094558573266,16,0
+293,"Regional Salt Lake City, UT",vgc22,vgc22,regional,163,2.443408384556376,32,0
+294,World Championships 2022,vgc22,vgc22,worlds,307,5.490721787407934,64,0
+295,London Open,vgc22,vgc22,online,364,1.4133564933303358,64,0
+296,"Regional San Diego, CA",sva,sva,regional,531,3.007216668470995,32,32
+297,Regional Liverpool,sva,sva,regional,487,2.9658558277502176,44,44
+298,"Regional Orlando, FL",svb,svb,regional,782,3.192388374717033,43,43
+299,"Regional Knoxville, TN",svb,svb,regional,622,3.082869941268445,55,55
+3,EUIC 2016,vgc17,vgc17,international,565,4.555346930014225,32,8
+30,"NAIC 2017, Indianapolis",vgc17,vgc17,international,399,4.305875923623474,32,11
+300,"Regional Vancouver, BC",svb,svb,regional,309,2.7484619545721314,32,32
+302,"Regional Fort Wayne, IN",svc,svc,regional,535,3.010805540918541,47,47
+303,"Regional Portland, OR",svc,svc,regional,469,2.9478494911460036,41,41
+304,"Regional Hartford, CT",svc,svc,regional,675,3.1219878055089385,60,60
+305,"Regional Milwaukee, WI",svc,svc,regional,563,3.0352019790710223,50,50
+306,Regional Bochum,svb,svb,regional,573,3.0436224459252856,52,52
+307,Regional Malmö,svc,svc,regional,275,2.6928028006647615,32,32
+308,Regional Perth,svb,svb,regional,113,2.269170607408883,16,16
+309,Regional Sydney,svc,svc,regional,190,2.516428442528257,16,16
+31,World Championships 2017,vgc17,vgc17,worlds,81,4.222626184249,16,9
+310,Special Event Utrecht,svb,svb,special,460,2.938586023021285,46,46
+311,Special Event Torino,svc,svc,special,582,3.051076373424118,50,50
+312,"OCIC 2023, Melbourne",svb,svb,online,282,1.3524013304554703,32,32
+313,"EUIC 2023, London",svc,svc,international,773,4.780274164947822,70,70
+315,"Regional Charlotte, NC",svb,svb,regional,730,3.15946414809503,64,64
+316,"Regional Fresno, CA",svc,svc,regional,285,2.7098548577938995,32,32
+317,Special Event Caguas,svc,svc,special,37,1.7428120222383336,8,0
+319,World Championships 2023,svd,svd,worlds,336,5.576945840482949,113,113
+32,"Regional Phoenix, AZ",vgc16,vgc16,regional,137,2.3607075082328866,8,1
+321,"NAIC 2023, Columbus",svc,svc,international,777,4.783978649166982,69,69
+322,Regional Pittsburgh,svd,svd,regional,424,2.89962994692427,39,39
+323,Players Cup 1 Global Finals,swsh5,swsh5,online,16,0.6787135837847285,16,0
+325,Regional Sacramento,sve,sve,regional,409,2.8824144818019066,36,36
+326,Regional Toronto,sve,sve,regional,543,3.017903629728835,50,50
+327,Regional San Antonio,sve,sve,regional,523,2.9999572533564116,46,46
+328,Regional Portland,svf,svf,regional,502,2.980360837606358,45,45
+329,Regional Charlotte,svf,svf,regional,845,3.2294652718096954,75,75
+33,"Regional Orlando, FL",vgc16,vgc16,regional,150,2.4038401386464368,8,0
+330,Regional Knoxville,svf,svf,regional,467,2.9458063655274436,40,40
+331,Regional Vancouver,svf,svf,regional,401,2.8729735412253388,36,36
+332,Regional Orlando,svf,svf,regional,824,3.2174223195647924,73,73
+333,Regional Indianapolis,svg,svg,regional,688,3.1311140287072816,61,61
+334,Regional Los Angeles,svg,svg,regional,612,3.075117146999481,55,55
+336,Regional Lille,sve,sve,regional,532,3.0081164100152176,48,48
+337,Regional Gdańsk,sve,sve,regional,328,2.776962162837507,32,32
+338,Regional Stuttgart,sve,sve,regional,466,2.944781526138834,42,42
+34,"Regional Philadelphia, PA",vgc16,vgc16,regional,250,2.6473120876827148,16,0
+340,Regional Dortmund,svf,svf,regional,551,3.0248980930966374,48,48
+341,Special Event Utrecht,svf,svf,special,658,3.10978503662636,49,49
+343,Regional Liverpool,svf,svf,regional,664,3.11412747328465,55,55
+344,Regional Curitiba,svd,svd,regional,93,2.176748101468597,16,16
+345,Regional Brisbane,sve,sve,regional,189,2.5139134119157402,16,16
+346,Regional Melbourne,svf,svf,regional,263,2.6715054175056063,32,32
+347,Regional Perth,svf,svf,regional,158,2.4285740035552372,16,16
+35,"Regional Fort Wayne, IN",vgc16,vgc16,regional,103,2.2251844876182205,8,0
+350,Players Cup 4 Global Finals,swsh9,swsh9,online,16,0.6787135837847285,15,0
+351,Players Cup 2 Global Finals,swsh7,swsh7,online,16,0.6787135837847285,15,0
+352,Players Cup 3 Global Finals,swsh8,swsh8,online,16,0.6787135837847285,16,0
+353,Special Event Barcelona,svd,svd,special,314,2.7561279138192907,32,32
+354,Regional Peoria,sve,sve,regional,448,2.92594936353135,41,41
+355,"NAIC 2024, New Orleans",svg,svg,international,921,4.90602197317974,80,80
+356,"EUIC 2024, London",svf,svf,international,975,4.9469266802731395,87,87
+357,LAIC 2023,sve,sve,international,393,4.295014230517726,34,34
+358,World Championships 2024,svg,svg,worlds,694,6.270536414057621,106,106
+359,Special Event Bologna,svg,svg,special,898,3.258577891668234,69,69
+36,Anaheim Open,vgc17,vgc17,online,350,1.4039871829171207,16,1
+360,Regional Santiago,svg,svg,regional,153,2.4132656012720917,16,16
+361,Regional Stockholm,svg,svg,regional,256,2.6586302257643437,32,32
+362,Regional São Paulo,svf,svf,regional,223,2.592785815960164,16,16
+363,Regional Goiânia,svf,svf,regional,102,2.220555347920802,16,16
+364,Regional Louisville,svh,svh,regional,753,3.174306521959855,109,109
+365,Regional Sacramento,svh,svh,regional,590,3.057606113083825,86,86
+366,Regional Toronto,svh,svh,regional,735,3.1627300927898396,105,105
+367,Regional Vancouver,svg,svg,regional,426,2.901879304255376,61,61
+368,Regional Milwaukee,svi,svi,regional,743,3.167909734929025,107,107
+37,Special Event Singapore,vgc17,vgc17,special,67,2.021617752433208,8,0
+370,Regional Lille,svh,svh,regional,638,3.095019238375091,92,92
+371,Regional Gdańsk,svh,svh,regional,478,2.9569372453386253,69,69
+372,Regional Stuttgart,svh,svh,regional,670,3.1184309054940207,96,96
+373,Regional Birmingham,svg,svg,regional,571,3.0419501502257753,81,81
+374,Regional Stockholm,svg,svg,regional,344,2.7997136054784173,49,49
+375,Special Event Seville,svg,svg,special,467,2.9458063655274436,66,66
+376,Special Event Utrecht,svi,svi,special,619,3.080557247004007,89,89
+377,Special Event Bologna,svi,svi,special,684,3.1283244299590183,96,96
+378,Regional Joinville,svh,svh,regional,111,2.260690523528288,38,38
+379,Special Event Lima,svh,svh,special,109,2.2520576371487127,35,35
+38,Special Event Kuala Lumpur,vgc17,vgc17,special,105,2.2343107108165636,8,0
+380,Special Event Buenos Aires,svh,svh,special,60,1.9695699504545905,14,14
+381,Special Event Bogota,svh,svh,special,61,1.9773605648947246,14,14
+382,Regional Rio de Janeiro,svg,svg,regional,155,2.419447780356894,34,34
+383,Regional Mérida,svg,svg,regional,182,2.49592853562514,40,40
+384,Regional Fortaleza,svg,svg,regional,117,2.2856933561820374,40,40
+385,Regional Monterrey,svg,svg,regional,226,2.599159908619131,49,49
+386,Regional Santiago,svi,svi,regional,131,2.339410125073731,30,30
+387,Regional Perth,svh,svh,regional,173,2.4717664968078106,38,38
+388,Regional Brisbane,svg,svg,regional,217,2.579777445001506,49,49
+389,Regional Dortmund,svh,svh,regional,710,3.1461730813334015,101,101
+39,Regional Kuala Lumpur,vgc17,vgc17,regional,69,2.035506035910068,8,0
+390,Regional Baltimore,svh,svh,regional,647,3.101720217977824,92,92
+391,LAIC 2024,svh,svh,international,455,4.400041788408951,65,65
+392,Regional San Antonio,svg,svg,regional,602,3.067236833964013,85,85
+393,"EUIC 2025, London",svg,svg,international,1257,5.129336098305147,181,181
+394,Regional Atlanta,svg,svg,regional,783,3.1929998773290738,112,112
+395,Regional Melbourne,svi,svi,regional,258,2.6623442926695504,38,38
+396,Regional Portland,svi,svi,regional,466,2.944781526138834,67,67
+397,"NAIC 2025, New Orleans",svi,svi,international,1129,5.05221901360542,162,162
+398,Special Event San Juan,svg,svg,special,98,2.2015781253805287,32,32
+399,World Championships 2025,svi,svi,worlds,371,5.671628884994298,53,53
+4,Dutch Open,vgc17,vgc17,online,54,0.9599811723584185,8,0
+40,Special Event Singapore,vgc17,vgc17,special,50,1.8837857527400061,8,0
+400,Regional Frankfurt,svh,svh,regional,742,3.1672653337135306,107,107
+401,Regional Monterrey,svh,svh,regional,282,2.7048026609109406,38,38
+402,"Regional Pittsburgh, PA",svh,svh,regional,746,3.169837754558994,107,107
+403,Regional Belo Horizonte,svh,svh,regional,185,2.503719150065274,28,28
+404,"Regional Milwaukee, WI",svh,svh,regional,709,3.145498750143275,101,101
+405,Regional Lille,svh,svh,regional,679,3.12481443454249,98,98
+406,Regional Brisbane,svh,svh,regional,210,2.5641406929692305,31,31
+407,Regional Gdańsk,svh,svh,regional,418,2.89281780991685,59,59
+408,"Regional Las Vegas, NV",svh,svh,regional,705,3.1427918941776753,101,101
+409,LAIC 2025,svh,svh,international,518,4.493045430824767,73,73
+41,Special Event Hong Kong,vgc17,vgc17,special,50,1.8837857527400061,8,0
+410,Regional Stuttgart,svh,svh,regional,661,3.111961174651338,95,95
+411,Regional Natal,svb,svb,regional,83,2.1228585238350863,8,8
+412,Regional São Paulo,svc,svc,regional,275,2.6928028006647615,32,32
+413,Regional Santiago,svc,svc,regional,131,2.339410125073731,16,16
+414,Regional Toronto,svf,svf,regional,750,3.1723964374439437,107,107
+415,Regional Birmingham,svf,svf,regional,688,3.1311140287072816,99,99
+416,Regional Mérida,svf,svf,regional,234,2.615754198714128,34,34
+417,Special Event Auckland,svf,svf,special,43,1.8130515399031815,10,10
+418,Regional Sydney,svf,svf,regional,278,2.6979824428039474,40,40
+419,Regional Santiago,svf,svf,regional,214,2.5731383702029795,31,31
+42,Regional Hong Kong,vgc17,vgc17,regional,66,2.014519663622914,8,0
+420,"EUIC 2026, London",svf,svf,international,1455,5.2343837007763225,210,210
+421,"Regional Seattle, WA",svf,svf,regional,822,3.2162594252281242,118,118
+422,Special Event San Juan,svf,svf,special,99,2.2063933642185645,23,23
+423,Regional Curitiba,svf,svf,regional,180,2.4906635130648973,27,27
+424,"Regional Houston, TX",svf,svf,regional,625,3.085171525669724,88,88
+425,Special Event Seville,svf,svf,special,595,3.0616424657816244,84,84
+426,"Regional Orlando, FL",svi,svi,regional,676,3.1226960277095817,96,96
+427,Regional Querétaro,svi,svi,regional,270,2.6840436493664175,39,39
+428,Regional Prague,svi,svi,regional,558,3.0309355908481668,81,81
+429,"Regional Los Angeles, CA",svi,svi,regional,542,3.0170220982354463,77,77
+43,Special Event Singapore,vgc17,vgc17,special,57,1.945407911637261,8,0
+430,Regional Campinas,svi,svi,regional,220,2.5863257778920503,31,31
+431,Regional Utrecht,svi,svi,regional,415,2.889375072481972,60,60
+432,Regional Melbourne,svi,svi,regional,291,2.7198021818470166,41,41
+433,Special Event Lima,svi,svi,special,77,2.0873524879250187,18,18
+434,"Regional Indianapolis, IN",m-a,m-a,regional,1013,3.3162510982476125,145,145
+435,Special Event Turin,m-a,m-a,special,940,3.2804542065195395,135,135
+436,"NAIC 2026, New Orleans",m-a,m-a,international,1096,5.0309187967006075,156,156
+437,World Championships 2026,m-b,m-b,worlds,395,5.731537420488561,57,57
+438,Special Event Buenos Aires,svh,svh,special,93,2.176748101468597,32,32
+439,Regional London,vgc15,vgc15,regional,124,2.31330416903222,8,0
+44,Special Event Kuala Lumpur,vgc17,vgc17,special,101,2.215881045171882,8,0
+440,Special Event Bogota,svg,svg,special,55,1.9285952310964127,8,0
+441,"Regional Baltimore, MD",m-c,m-c,regional,1081,3.3473494468476073,155,155
+442,Regional Brisbane,m-c,m-c,regional,327,2.7755036769882513,47,47
+443,Regional Frankfurt,m-c,m-c,regional,1129,3.3681460090702804,163,163
+444,Regional Recife,m-c,m-c,regional,222,2.590642133495823,31,31
+445,"Regional Louisville, KY",m-c,m-c,regional,1013,3.3162510982476125,145,145
+446,Regional Nice,m-c,m-c,regional,862,3.2389973684700526,125,125
+447,Regional Puebla,m-c,m-c,regional,333,2.784188728671542,48,48
+448,Regional Gdańsk,m-c,m-c,regional,758,3.177473170840441,110,110
+45,Special Event Singapore,vgc18,vgc18,special,57,1.945407911637261,8,0
+450,LAIC 2026,m-c,m-c,international,652,4.658104323012519,93,93
+46,World Championships 2016,vgc16,vgc16,worlds,107,4.486532680750799,16,16
+47,World Championships 2015,vgc15,vgc15,worlds,77,4.174704975850037,17,9
+48,"Regional Madison, WI",vgc17,vgc17,regional,150,2.4038401386464368,8,0
+49,World Championships 2010,vgc10,vgc10,worlds,30,3.290530544925698,8,0
+5,Dreamhack Regionals 2017,vgc17,vgc17,regional,129,2.332095292431876,8,1
+50,World Championships 2011,vgc11,vgc11,worlds,30,3.290530544925698,8,1
+51,World Championships 2012,vgc12,vgc12,worlds,40,3.558435599385249,8,5
+52,World Championships 2013,vgc13,vgc13,worlds,60,3.939139900909181,16,1
+53,World Championships 2014,vgc14,vgc14,worlds,60,3.939139900909181,16,6
+54,"Regional San Jose, CA",vgc17,vgc17,regional,244,2.635720097278978,16,1
+55,"Regional Dallas, TX",vgc17,vgc17,regional,250,2.6473120876827148,16,1
+56,"Regional Athens, GA",vgc17,vgc17,regional,358,2.8187717181474476,16,0
+57,"Regional Anaheim, CA",vgc17,vgc17,regional,324,2.7711013896774066,16,0
+58,"Regional Collinsville, IL",vgc17,vgc17,regional,287,2.7131936325004773,16,1
+59,"Regional Portland, OR",vgc17,vgc17,regional,130,2.33576666849266,8,1
+6,Regional Sheffield,vgc17,vgc17,regional,154,2.4163666621402555,8,1
+60,"Regional Salt Lake City, UT",vgc17,vgc17,regional,150,2.4038401386464368,8,0
+62,"Regional Roanoke, VA",vgc17,vgc17,regional,178,2.485339989056858,8,0
+63,Regional Toronto,vgc17,vgc17,regional,114,2.273355020307868,8,0
+64,"Regional Seattle, WA",vgc17,vgc17,regional,150,2.4038401386464368,8,1
+65,"Regional Fort Wayne, IN",vgc17,vgc17,regional,170,2.4634339001475567,8,1
+66,"Regional Hartford, CT",vgc17,vgc17,regional,222,2.590642133495823,8,1
+67,Regional Vancouver,vgc17,vgc17,regional,87,2.1451468323350573,8,0
+68,"Regional Daytona Beach, FL",vgc17,vgc17,regional,85,2.134132272957449,8,1
+69,"Regional Memphis, TN",vgc17,vgc17,regional,130,2.33576666849266,8,0
+7,Regional Malmö,vgc17,vgc17,regional,100,2.21116068943773,8,1
+70,"Regional San Jose, CA",vgc17,vgc17,regional,142,2.3777595653620236,8,0
+71,"Regional Dallas, TX",vgc18,vgc18,regional,349,2.8066074255874742,16,0
+72,"Regional Collinsville, IL",vgc18,vgc18,regional,190,2.516428442528257,8,1
+73,"Regional Costa Mesa, CA",vgc18,vgc18,regional,177,2.482655879899535,8,0
+74,"Regional Charlotte, NC",vgc18,vgc18,regional,105,2.2343107108165636,8,1
+75,"Regional Portland, OR",vgc18,vgc18,regional,89,2.155913852450381,8,1
+76,"Regional Salt Lake City, UT",vgc18,vgc18,regional,89,2.155913852450381,8,0
+77,Regional Toronto,vgc18,vgc18,regional,120,2.2977219100788604,8,1
+78,"Regional Roanoke, VA",vgc18,vgc18,regional,110,2.2563935240393143,8,0
+79,"Regional Madison, WI",vgc18,vgc18,regional,101,2.215881045171882,8,0
+8,Special Event Lyon,vgc17,vgc17,special,64,2.0,8,0
+80,Dreamhack Regionals 2018,vgc18,vgc18,regional,155,2.419447780356894,8,1
+81,Regional Malmö,vgc18,vgc18,regional,93,2.176748101468597,8,1
+82,Regional Buenos Aires,vgc17,vgc17,regional,125,2.31712181657376,8,0
+83,Special Event Bogota,vgc17,vgc17,special,36,1.730034938868765,8,0
+84,Special Event Santiago,vgc17,vgc17,special,45,1.8343489230623369,8,0
+85,Special Event Asuncion,vgc17,vgc17,special,22,1.5022536306304612,4,0
+86,Special Event Buenos Aires,vgc17,vgc17,special,45,1.8343489230623369,8,0
+87,Special Event Guayaquil,vgc17,vgc17,special,23,1.5226444624661764,4,0
+88,Special Event La Libertad,vgc17,vgc17,special,37,1.7428120222383336,8,0
+89,Special Event Sao Paulo,vgc17,vgc17,special,50,1.8837857527400061,8,0
+9,Danish Open,vgc17,vgc17,online,22,0.7511268153152306,4,0
+90,Special Event Lima,vgc17,vgc17,special,41,1.7907632314032107,8,0
+94,Special Event Lince,vgc17,vgc17,special,32,1.6752195402099797,8,0
+95,Special Event San Jose,vgc17,vgc17,special,24,1.542202779354813,8,0
+96,Special Event San Pedro,vgc17,vgc17,special,17,1.3848124627729743,4,0
+98,Special Event Lima,vgc17,vgc17,special,47,1.8547397548980522,8,0
+99,Special Event Lima,vgc17,vgc17,special,39,1.7673872669730335,8,0
