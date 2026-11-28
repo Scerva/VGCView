@@ -1,4 +1,4 @@
-# pokegoat
+# VGCView
 
 **Which Pokémon is the most competitively successful of all time?**
 
