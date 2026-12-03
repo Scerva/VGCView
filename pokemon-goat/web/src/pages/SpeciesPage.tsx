@@ -126,7 +126,10 @@ function InfoTip({ text }: { text: string }) {
 // ── Data hooks ──────────────────────────────────────────────────────────────
 
 interface TeammateEntry { species: string; count: number; pct: number; }
+interface H2HEntry { opp: string; wins: number; total: number; win_rate: number; }
+
 let _teammatesCache: Record<string, TeammateEntry[]> | null = null;
+let _h2hCache: Record<string, H2HEntry[]> | null = null;
 
 function useTeammates(slug: string): TeammateEntry[] {
   const [data, setData] = useState<TeammateEntry[]>([]);
@@ -134,6 +137,18 @@ function useTeammates(slug: string): TeammateEntry[] {
     if (_teammatesCache) { setData(_teammatesCache[slug] ?? []); return; }
     fetch("/data/teammates.json").then(r => r.json()).then((d: Record<string, TeammateEntry[]>) => {
       _teammatesCache = d;
+      setData(d[slug] ?? []);
+    }).catch(() => {});
+  }, [slug]);
+  return data;
+}
+
+function useH2H(slug: string): H2HEntry[] {
+  const [data, setData] = useState<H2HEntry[]>([]);
+  useEffect(() => {
+    if (_h2hCache) { setData(_h2hCache[slug] ?? []); return; }
+    fetch("/data/h2h.json").then(r => r.json()).then((d: Record<string, H2HEntry[]>) => {
+      _h2hCache = d;
       setData(d[slug] ?? []);
     }).catch(() => {});
   }, [slug]);
@@ -173,6 +188,7 @@ export function SpeciesPage({ seasons, career }: Props) {
   const car = career.find(c => c.species === name);
   const introYear = useIntroYear(name);
   const teammates = useTeammates(name);
+  const h2h = useH2H(name);
 
   // Swipe to navigate
   const touchStartX = useRef<number | null>(null);
@@ -434,6 +450,51 @@ export function SpeciesPage({ seasons, career }: Props) {
         </div>
       )}
 
+
+      {/* Head-to-Head */}
+      {h2h.length > 0 && (
+        <div className="panel">
+          <div className="panel-header">
+            <h2 className="panel-title">Head-to-Head</h2>
+            <span style={{ fontSize: 10, color: "var(--text3)", fontWeight: 300, marginLeft: "auto" }}>
+              actual match win rate · SV era · {h2h.reduce((s, e) => s + e.total, 0).toLocaleString()} matches
+            </span>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 0, background: "var(--line)" }}>
+            {h2h.slice(0, 10).map(entry => {
+              const pct = Math.round(entry.win_rate * 100);
+              const favor = pct > 50;
+              const barColor = colors[name] ?? "var(--blue)";
+              return (
+                <div
+                  key={entry.opp}
+                  style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 16px", background: "var(--bg)", cursor: "pointer" }}
+                  onClick={() => navigate(`/species/${entry.opp}`)}
+                  onMouseEnter={e => (e.currentTarget.style.background = "var(--surface)")}
+                  onMouseLeave={e => (e.currentTarget.style.background = "var(--bg)")}
+                >
+                  <img src={`https://r2.limitlesstcg.net/sprites/home-sv/${entry.opp}.png`} alt={entry.opp}
+                    style={{ width: 32, height: 32, objectFit: "contain", flexShrink: 0 }}
+                    onError={e => { (e.target as HTMLImageElement).style.visibility = "hidden"; }} />
+                  <span style={{ fontSize: 12, fontWeight: 400, textTransform: "capitalize", color: "var(--text)", width: 150, flexShrink: 0 }}>
+                    {entry.opp.replace(/-/g, " ")}
+                  </span>
+                  <div style={{ flex: 1, height: 4, background: "var(--line2)", position: "relative" }}>
+                    <div style={{ position: "absolute", left: 0, top: 0, height: "100%", width: `${pct}%`, background: favor ? barColor : "var(--text3)" }} />
+                    <div style={{ position: "absolute", left: "50%", top: "50%", width: 1, height: 8, background: "var(--line2)", transform: "translate(-50%,-50%)" }} />
+                  </div>
+                  <span style={{ fontSize: 11, fontWeight: 500, color: favor ? barColor : "var(--text3)", width: 36, textAlign: "right", flexShrink: 0 }}>
+                    {pct}%
+                  </span>
+                  <span style={{ fontSize: 10, color: "var(--text3)", width: 56, textAlign: "right", flexShrink: 0 }}>
+                    {entry.total.toLocaleString()}
+                  </span>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Per-era table */}
       <div className="panel">

@@ -63,58 +63,46 @@ def build_teammates(df: pd.DataFrame, top_n: int = 8) -> dict:
     return out
 
 
-def build_h2h(df: pd.DataFrame, min_encounters: int = 15, top_n: int = 12) -> dict:
-    """Placement-based H2H: within a tournament, does A's team outplace B's team?
+def build_h2h_from_matches(
+    matches_jsonl: str = "data/processed/official_matches.jsonl",
+    min_encounters: int = 10,
+    top_n: int = 12,
+) -> dict:
+    """Real match-level H2H from rk9 pairings.
 
-    win_rate = fraction of shared tournaments where A placed higher (lower rank #).
+    For each match we know exactly which 6-mon team beat which 6-mon team.
+    win_rate for species A vs B = wins where A was on the winning team /
+    total matches where A and B were on opposing teams.
     """
-    # Keep only clean 6-mon teams
-    team_sizes = df.groupby(["tournament_id", "rank"]).size()
-    valid = team_sizes[team_sizes == 6].reset_index()[["tournament_id", "rank"]]
-    df6 = df.merge(valid, on=["tournament_id", "rank"])
+    m = pd.read_json(matches_jsonl, lines=True)
 
-    # One row per (tournament, species, rank) — deduplicated
-    sp_rank = df6[["tournament_id", "species", "rank"]].drop_duplicates()
+    rows = []
+    for _, r in m.iterrows():
+        t1 = list(r["team1"])
+        t2 = list(r["team2"])
+        win1 = int(r["p1_win"])
+        for a in t1:
+            for b in t2:
+                if a == b:
+                    continue  # skip mirror matchups
+                # canonical order: a < b so we store once
+                if a < b:
+                    rows.append({"a": a, "b": b, "win_a": win1})
+                else:
+                    rows.append({"a": b, "b": a, "win_a": 1 - win1})
 
-    # Self-join on tournament to get all pairs within same tournament
-    pairs = sp_rank.merge(sp_rank, on="tournament_id", suffixes=("_a", "_b"))
-    pairs = pairs[pairs["species_a"] < pairs["species_b"]]  # avoid duplicates
-
-    wins_a = (pairs["rank_a"] < pairs["rank_b"]).astype(int)
-    pairs = pairs.assign(wins_a=wins_a)
-
-    agg = pairs.groupby(["species_a", "species_b"]).agg(
-        total=("wins_a", "count"),
-        wins_a=("wins_a", "sum"),
-    ).reset_index()
+    pairs = pd.DataFrame(rows)
+    agg = pairs.groupby(["a", "b"]).agg(total=("win_a", "count"), wins_a=("win_a", "sum")).reset_index()
     agg = agg[agg["total"] >= min_encounters]
     agg["win_rate_a"] = (agg["wins_a"] / agg["total"]).round(3)
 
-    # Career rank for ordering by relevance
-    # Build per-species total appearances for ranking popularity
-    pop = df6.groupby("species").size().rename("pop")
-
     out: dict[str, list] = defaultdict(list)
     for _, row in agg.iterrows():
-        a, b = row["species_a"], row["species_b"]
-        out[a].append({
-            "opp": b,
-            "wins": int(row["wins_a"]),
-            "total": int(row["total"]),
-            "win_rate": float(row["win_rate_a"]),
-        })
-        out[b].append({
-            "opp": a,
-            "wins": int(row["total"] - row["wins_a"]),
-            "total": int(row["total"]),
-            "win_rate": round(1.0 - row["win_rate_a"], 3),
-        })
+        a, b = row["a"], row["b"]
+        out[a].append({"opp": b, "wins": int(row["wins_a"]), "total": int(row["total"]), "win_rate": float(row["win_rate_a"])})
+        out[b].append({"opp": a, "wins": int(row["total"] - row["wins_a"]), "total": int(row["total"]), "win_rate": round(1.0 - float(row["win_rate_a"]), 3)})
 
-    # Sort each species' matchups by total encounters (most common opponents first)
-    result = {}
-    for mon, matchups in out.items():
-        result[mon] = sorted(matchups, key=lambda x: -x["total"])[:top_n]
-    return result
+    return {mon: sorted(matchups, key=lambda x: -x["total"])[:top_n] for mon, matchups in out.items()}
 
 
 def build_momentum(
@@ -226,8 +214,8 @@ def build_all(
     (out / "teammates.json").write_text(json.dumps(teammates))
     print(f"  {len(teammates)} species written to {out}/teammates.json")
 
-    print("Building H2H matchups…")
-    h2h = build_h2h(df)
+    print("Building H2H matchups (real match data)…")
+    h2h = build_h2h_from_matches()
     (out / "h2h.json").write_text(json.dumps(h2h))
     print(f"  {len(h2h)} species written to {out}/h2h.json")
 
