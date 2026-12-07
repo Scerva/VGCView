@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+<head>
+<script>
+  // Redirect 404s back to the SPA so React Router can handle them
+  const path = window.location.pathname.replace('/VGCView', '') || '/';
+  window.location.replace('/VGCView/?r=' + encodeURIComponent(path + window.location.search));
+</script>
+</head>
+</html>
