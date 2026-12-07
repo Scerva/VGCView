@@ -25,7 +25,7 @@ function useSpeciesColors(): Record<string, string> {
   return colors;
 }
 
-function RankNav({ entry, direction, side, colors }: { entry: CareerEntry; direction: "prev" | "next"; side: "left" | "right"; colors: Record<string, string> }) {
+function RankNav({ entry, side, colors }: { entry: CareerEntry; side: "left" | "right"; colors: Record<string, string> }) {
   const [hovered, setHovered] = useState(false);
   const navigate = useNavigate();
   const accentColor = colors[entry.species] ?? "var(--text3)";
@@ -277,8 +277,8 @@ export function SpeciesPage({ seasons, career }: Props) {
   return (
     <div>
       {/* left = worse rank (higher number), right = better rank (lower number) */}
-      {nextEntry && <RankNav entry={nextEntry} direction="next" side="left" colors={colors} />}
-      {prevEntry && <RankNav entry={prevEntry} direction="prev" side="right" colors={colors} />}
+      {nextEntry && <RankNav entry={nextEntry} side="left" colors={colors} />}
+      {prevEntry && <RankNav entry={prevEntry} side="right" colors={colors} />}
 
       {/* Spectrum — bleeds to full viewport width */}
       <div style={{ margin: "0 -32px 8px", overflow: "visible" }}>
