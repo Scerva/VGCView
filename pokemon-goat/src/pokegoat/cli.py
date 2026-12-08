@@ -37,6 +37,26 @@ def _export_web(sc, car, out_dir="web/public/data", synthetic=False, label=""):
     import datetime
 
     # career.json
+    # Build best-tournament lookup from results CSVs if available
+    best_tourney: dict = {}
+    app_path = Path("results/official_appearances.csv")
+    ev_path  = Path("results/official_events.csv")
+    if app_path.exists() and ev_path.exists():
+        import pandas as _pd
+        app = _pd.read_csv(app_path)
+        ev  = _pd.read_csv(ev_path)
+        # best finish per species
+        idx = app.groupby("species")["rank"].idxmin()
+        best = app.loc[idx, ["species", "tournament_id", "rank"]].copy()
+        best = best.merge(ev[["tournament_id", "name", "era"]], on="tournament_id", how="left")
+        for _, row in best.iterrows():
+            best_tourney[row["species"]] = {
+                "best_tournament_rank": int(row["rank"]),
+                "best_tournament_id":   str(row["tournament_id"]),
+                "best_tournament_name": str(row["name"]),
+                "best_tournament_date": None,
+            }
+
     car_reset = car.reset_index()
     car_reset.columns = [c.lower() for c in car_reset.columns]
     car_list = []
@@ -48,6 +68,7 @@ def _export_web(sc, car, out_dir="web/public/data", synthetic=False, label=""):
             else:
                 d[k] = v
         d["rank"] = i + 1
+        d.update(best_tourney.get(d.get("species", ""), {}))
         car_list.append(d)
     (out / "career.json").write_text(json.dumps(car_list, indent=2))
 

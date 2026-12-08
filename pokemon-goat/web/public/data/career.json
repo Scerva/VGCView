@@ -13,7 +13,11 @@
     "era_dominance": 50.542310012720414,
     "top_cut_rate": 0.56264341441028,
     "consistency": 2.034547152194211,
-    "rank": 1
+    "rank": 1,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "108",
+    "best_tournament_name": "Special Event AR",
+    "best_tournament_date": null
   },
   {
     "species": "amoonguss",
@@ -29,7 +33,11 @@
     "era_dominance": 25.02567794764435,
     "top_cut_rate": 0.6185858585858586,
     "consistency": 1.9736842105263157,
-    "rank": 2
+    "rank": 2,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "114",
+    "best_tournament_name": "NAIC 2018, Columbus",
+    "best_tournament_date": null
   },
   {
     "species": "rillaboom",
@@ -45,7 +53,11 @@
     "era_dominance": 40.5814287684612,
     "top_cut_rate": 0.48428173497811383,
     "consistency": 2.2043859649122806,
-    "rank": 3
+    "rank": 3,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "280",
+    "best_tournament_name": "Regional Indianapolis, IN",
+    "best_tournament_date": null
   },
   {
     "species": "flutter-mane",
@@ -61,7 +73,11 @@
     "era_dominance": 43.46147044113194,
     "top_cut_rate": 0.5757128810226155,
     "consistency": 1.4456289978678039,
-    "rank": 4
+    "rank": 4,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "298",
+    "best_tournament_name": "Regional Orlando, FL",
+    "best_tournament_date": null
   },
   {
     "species": "urshifu-rapid-strike",
@@ -77,7 +93,11 @@
     "era_dominance": 57.546466731725616,
     "top_cut_rate": 0.5097613882863341,
     "consistency": 1.1634069400630915,
-    "rank": 5
+    "rank": 5,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "319",
+    "best_tournament_name": "World Championships 2023",
+    "best_tournament_date": null
   },
   {
     "species": "gholdengo",
@@ -93,7 +113,11 @@
     "era_dominance": 26.407398689680786,
     "top_cut_rate": 0.49514563106796117,
     "consistency": 2.3515981735159817,
-    "rank": 6
+    "rank": 6,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "296",
+    "best_tournament_name": "Regional San Diego, CA",
+    "best_tournament_date": null
   },
   {
     "species": "kingambit",
@@ -109,7 +133,11 @@
     "era_dominance": 15.921873680016361,
     "top_cut_rate": 0.44903988183161003,
     "consistency": 1.6967418546365916,
-    "rank": 7
+    "rank": 7,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "300",
+    "best_tournament_name": "Regional Vancouver, BC",
+    "best_tournament_date": null
   },
   {
     "species": "raging-bolt",
@@ -125,7 +153,11 @@
     "era_dominance": 52.17038718199583,
     "top_cut_rate": 0.48693379790940766,
     "consistency": 0.9663299663299664,
-    "rank": 8
+    "rank": 8,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "328",
+    "best_tournament_name": "Regional Portland",
+    "best_tournament_date": null
   },
   {
     "species": "garchomp",
@@ -141,7 +173,11 @@
     "era_dominance": 16.017392273811144,
     "top_cut_rate": 0.5741379310344827,
     "consistency": 8.111888111888112,
-    "rank": 9
+    "rank": 9,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "10",
+    "best_tournament_name": "Special Event Treviso",
+    "best_tournament_date": null
   },
   {
     "species": "dragonite",
@@ -157,7 +193,11 @@
     "era_dominance": 14.475306054309227,
     "top_cut_rate": 0.5227858985382631,
     "consistency": 3.0286458333333335,
-    "rank": 10
+    "rank": 10,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "297",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "sneasler",
@@ -173,7 +213,11 @@
     "era_dominance": 25.941359174761452,
     "top_cut_rate": 0.38510301109350237,
     "consistency": 11.631336405529954,
-    "rank": 11
+    "rank": 11,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "364",
+    "best_tournament_name": "Regional Louisville",
+    "best_tournament_date": null
   },
   {
     "species": "landorus-therian",
@@ -189,7 +233,11 @@
     "era_dominance": 19.780492439434525,
     "top_cut_rate": 0.8427947598253275,
     "consistency": 3.808731808731809,
-    "rank": 12
+    "rank": 12,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "100",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "arcanine",
@@ -205,7 +253,11 @@
     "era_dominance": 23.21035804495017,
     "top_cut_rate": 0.8207043756670224,
     "consistency": 38.244897959183675,
-    "rank": 13
+    "rank": 13,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "10",
+    "best_tournament_name": "Special Event Treviso",
+    "best_tournament_date": null
   },
   {
     "species": "chien-pao",
@@ -221,7 +273,11 @@
     "era_dominance": 26.429648724197857,
     "top_cut_rate": 0.5142585551330798,
     "consistency": 1.022351797862002,
-    "rank": 14
+    "rank": 14,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "302",
+    "best_tournament_name": "Regional Fort Wayne, IN",
+    "best_tournament_date": null
   },
   {
     "species": "tapu-koko",
@@ -237,7 +293,11 @@
     "era_dominance": 35.900414969433776,
     "top_cut_rate": 0.9626288659793815,
     "consistency": 2.083221476510067,
-    "rank": 15
+    "rank": 15,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "10",
+    "best_tournament_name": "Special Event Treviso",
+    "best_tournament_date": null
   },
   {
     "species": "iron-hands",
@@ -253,7 +313,11 @@
     "era_dominance": 23.273850102186763,
     "top_cut_rate": 0.5847373637264618,
     "consistency": 0.923992673992674,
-    "rank": 16
+    "rank": 16,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "299",
+    "best_tournament_name": "Regional Knoxville, TN",
+    "best_tournament_date": null
   },
   {
     "species": "tornadus",
@@ -269,7 +333,11 @@
     "era_dominance": 16.504377511673983,
     "top_cut_rate": 0.5403846153846154,
     "consistency": 2.555282555282555,
-    "rank": 17
+    "rank": 17,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "107",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "whimsicott",
@@ -285,7 +353,11 @@
     "era_dominance": 13.452178417066051,
     "top_cut_rate": 0.47609942638623326,
     "consistency": 2.6215538847117794,
-    "rank": 18
+    "rank": 18,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "152",
+    "best_tournament_name": "Regional Sutton Coldfield",
+    "best_tournament_date": null
   },
   {
     "species": "porygon2",
@@ -301,7 +373,11 @@
     "era_dominance": 23.136955224037578,
     "top_cut_rate": 0.7621621621621621,
     "consistency": 35.23809523809524,
-    "rank": 19
+    "rank": 19,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "11",
+    "best_tournament_name": "Grand Open Milan",
+    "best_tournament_date": null
   },
   {
     "species": "farigiraf",
@@ -317,7 +393,11 @@
     "era_dominance": 12.21692956721203,
     "top_cut_rate": 0.43488372093023253,
     "consistency": 2.5671641791044775,
-    "rank": 20
+    "rank": 20,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "327",
+    "best_tournament_name": "Regional San Antonio",
+    "best_tournament_date": null
   },
   {
     "species": "tapu-fini",
@@ -333,7 +413,11 @@
     "era_dominance": 25.68354873523337,
     "top_cut_rate": 0.93042071197411,
     "consistency": 3.5517241379310347,
-    "rank": 21
+    "rank": 21,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "103",
+    "best_tournament_name": "Special Event CR",
+    "best_tournament_date": null
   },
   {
     "species": "calyrex-shadow",
@@ -349,7 +433,11 @@
     "era_dominance": 44.08960182096448,
     "top_cut_rate": 0.53375,
     "consistency": 1.3675213675213675,
-    "rank": 22
+    "rank": 22,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "281",
+    "best_tournament_name": "Special Event Bilbao",
+    "best_tournament_date": null
   },
   {
     "species": "pelipper",
@@ -365,7 +453,11 @@
     "era_dominance": 8.822905345398985,
     "top_cut_rate": 0.5042735042735043,
     "consistency": 2.6,
-    "rank": 23
+    "rank": 23,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "101",
+    "best_tournament_name": "Special Event EC",
+    "best_tournament_date": null
   },
   {
     "species": "ogerpon-hearthflame",
@@ -381,7 +473,11 @@
     "era_dominance": 26.071990913500407,
     "top_cut_rate": 0.49441340782122906,
     "consistency": 1.1511254019292605,
-    "rank": 24
+    "rank": 24,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "329",
+    "best_tournament_name": "Regional Charlotte",
+    "best_tournament_date": null
   },
   {
     "species": "chi-yu",
@@ -397,7 +493,11 @@
     "era_dominance": 18.428858506811086,
     "top_cut_rate": 0.5105540897097626,
     "consistency": 0.9717948717948718,
-    "rank": 25
+    "rank": 25,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "305",
+    "best_tournament_name": "Regional Milwaukee, WI",
+    "best_tournament_date": null
   },
   {
     "species": "ursaluna",
@@ -413,7 +513,11 @@
     "era_dominance": 17.983861312441565,
     "top_cut_rate": 0.483695652173913,
     "consistency": 1.3261261261261261,
-    "rank": 26
+    "rank": 26,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "356",
+    "best_tournament_name": "EUIC 2024, London",
+    "best_tournament_date": null
   },
   {
     "species": "kartana",
@@ -429,7 +533,11 @@
     "era_dominance": 21.183535049586123,
     "top_cut_rate": 0.9429657794676806,
     "consistency": 2.247863247863248,
-    "rank": 27
+    "rank": 27,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "10",
+    "best_tournament_name": "Special Event Treviso",
+    "best_tournament_date": null
   },
   {
     "species": "basculegion",
@@ -445,7 +553,11 @@
     "era_dominance": 15.479441917239061,
     "top_cut_rate": 0.354140127388535,
     "consistency": 16.020408163265305,
-    "rank": 28
+    "rank": 28,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "371",
+    "best_tournament_name": "Regional Gda\u0144sk",
+    "best_tournament_date": null
   },
   {
     "species": "landorus",
@@ -461,7 +573,11 @@
     "era_dominance": 18.11041796973884,
     "top_cut_rate": 0.49777777777777776,
     "consistency": 10.0,
-    "rank": 29
+    "rank": 29,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "265",
+    "best_tournament_name": "US Nationals 2013",
+    "best_tournament_date": null
   },
   {
     "species": "ursaluna-bloodmoon",
@@ -477,7 +593,11 @@
     "era_dominance": 20.798410180665186,
     "top_cut_rate": 0.4851190476190476,
     "consistency": 2.2779661016949153,
-    "rank": 30
+    "rank": 30,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "333",
+    "best_tournament_name": "Regional Indianapolis",
+    "best_tournament_date": null
   },
   {
     "species": "grimmsnarl",
@@ -493,7 +613,11 @@
     "era_dominance": 10.048297735111703,
     "top_cut_rate": 0.5232067510548524,
     "consistency": 5.642857142857143,
-    "rank": 31
+    "rank": 31,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "278",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "indeedee-f",
@@ -509,7 +633,11 @@
     "era_dominance": 9.25158128092449,
     "top_cut_rate": 0.436986301369863,
     "consistency": 3.492822966507177,
-    "rank": 32
+    "rank": 32,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "216",
+    "best_tournament_name": "Regional Malm\u00f6",
+    "best_tournament_date": null
   },
   {
     "species": "calyrex-ice",
@@ -525,7 +653,11 @@
     "era_dominance": 33.574109042465835,
     "top_cut_rate": 0.4840255591054313,
     "consistency": 1.1722846441947565,
-    "rank": 33
+    "rank": 33,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "295",
+    "best_tournament_name": "London Open",
+    "best_tournament_date": null
   },
   {
     "species": "tapu-lele",
@@ -541,7 +673,11 @@
     "era_dominance": 28.359960981695842,
     "top_cut_rate": 0.9714912280701754,
     "consistency": 1.3411764705882352,
-    "rank": 34
+    "rank": 34,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "10",
+    "best_tournament_name": "Special Event Treviso",
+    "best_tournament_date": null
   },
   {
     "species": "volcarona",
@@ -557,7 +693,11 @@
     "era_dominance": 8.028554054042754,
     "top_cut_rate": 0.4801178203240059,
     "consistency": 3.730769230769231,
-    "rank": 35
+    "rank": 35,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "103",
+    "best_tournament_name": "Special Event CR",
+    "best_tournament_date": null
   },
   {
     "species": "miraidon",
@@ -573,7 +713,11 @@
     "era_dominance": 42.202702736920386,
     "top_cut_rate": 0.47753743760399336,
     "consistency": 1.0,
-    "rank": 36
+    "rank": 36,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "333",
+    "best_tournament_name": "Regional Indianapolis",
+    "best_tournament_date": null
   },
   {
     "species": "archaludon",
@@ -589,7 +733,11 @@
     "era_dominance": 16.036155330227764,
     "top_cut_rate": 0.4108187134502924,
     "consistency": 2.235294117647059,
-    "rank": 37
+    "rank": 37,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "366",
+    "best_tournament_name": "Regional Toronto",
+    "best_tournament_date": null
   },
   {
     "species": "ogerpon-wellspring",
@@ -605,7 +753,11 @@
     "era_dominance": 19.981028272889233,
     "top_cut_rate": 0.5621890547263682,
     "consistency": 2.35546875,
-    "rank": 38
+    "rank": 38,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "327",
+    "best_tournament_name": "Regional San Antonio",
+    "best_tournament_date": null
   },
   {
     "species": "kyogre",
@@ -621,7 +773,11 @@
     "era_dominance": 24.179283343683537,
     "top_cut_rate": 0.6215753424657534,
     "consistency": 3.7435897435897436,
-    "rank": 39
+    "rank": 39,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "115",
+    "best_tournament_name": "Regional Philadelphia, PA",
+    "best_tournament_date": null
   },
   {
     "species": "urshifu",
@@ -637,7 +793,11 @@
     "era_dominance": 12.5891217584374,
     "top_cut_rate": 0.5373665480427047,
     "consistency": 2.54875283446712,
-    "rank": 40
+    "rank": 40,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "288",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "charizard",
@@ -653,7 +813,11 @@
     "era_dominance": 15.716297219391796,
     "top_cut_rate": 0.40589198036006546,
     "consistency": 3.174025974025974,
-    "rank": 41
+    "rank": 41,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "285",
+    "best_tournament_name": "Regional Vancouver",
+    "best_tournament_date": null
   },
   {
     "species": "tyranitar",
@@ -669,7 +833,11 @@
     "era_dominance": 7.994875379208532,
     "top_cut_rate": 0.590566037735849,
     "consistency": 4.732142857142857,
-    "rank": 42
+    "rank": 42,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "169",
+    "best_tournament_name": "Australian Nationals 2015",
+    "best_tournament_date": null
   },
   {
     "species": "xerneas",
@@ -685,7 +853,11 @@
     "era_dominance": 40.21310494291988,
     "top_cut_rate": 0.9326683291770573,
     "consistency": 2.132978723404255,
-    "rank": 43
+    "rank": 43,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "1",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "zamazenta",
@@ -701,7 +873,11 @@
     "era_dominance": 32.31707469120012,
     "top_cut_rate": 0.5052854122621564,
     "consistency": 1.0,
-    "rank": 44
+    "rank": 44,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "360",
+    "best_tournament_name": "Regional Santiago",
+    "best_tournament_date": null
   },
   {
     "species": "dondozo",
@@ -717,7 +893,11 @@
     "era_dominance": 7.977809291467277,
     "top_cut_rate": 0.518664047151277,
     "consistency": 0.9922027290448343,
-    "rank": 45
+    "rank": 45,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "297",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "snorlax",
@@ -733,7 +913,11 @@
     "era_dominance": 18.827587149881758,
     "top_cut_rate": 0.9069767441860465,
     "consistency": 34.4,
-    "rank": 46
+    "rank": 46,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "104",
+    "best_tournament_name": "Special Event CO",
+    "best_tournament_date": null
   },
   {
     "species": "thundurus",
@@ -749,7 +933,11 @@
     "era_dominance": 18.101874798562015,
     "top_cut_rate": 0.779835390946502,
     "consistency": 10.125,
-    "rank": 47
+    "rank": 47,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "110",
+    "best_tournament_name": "German Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "ninetales-alola",
@@ -765,7 +953,11 @@
     "era_dominance": 11.370187473875417,
     "top_cut_rate": 0.5606060606060606,
     "consistency": 5.703703703703703,
-    "rank": 48
+    "rank": 48,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "17",
+    "best_tournament_name": "Special Event Bilbao",
+    "best_tournament_date": null
   },
   {
     "species": "torkoal",
@@ -781,7 +973,11 @@
     "era_dominance": 5.665700305937529,
     "top_cut_rate": 0.4830508474576271,
     "consistency": 4.034188034188034,
-    "rank": 49
+    "rank": 49,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "16",
+    "best_tournament_name": "Regional Bremen",
+    "best_tournament_date": null
   },
   {
     "species": "annihilape",
@@ -797,7 +993,11 @@
     "era_dominance": 8.862909861712334,
     "top_cut_rate": 0.4294117647058823,
     "consistency": 3.0357142857142856,
-    "rank": 50
+    "rank": 50,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "317",
+    "best_tournament_name": "Special Event Caguas",
+    "best_tournament_date": null
   },
   {
     "species": "heatran",
@@ -813,7 +1013,11 @@
     "era_dominance": 13.030143546674946,
     "top_cut_rate": 0.7716535433070866,
     "consistency": 1.6422413793103448,
-    "rank": 51
+    "rank": 51,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "101",
+    "best_tournament_name": "Special Event EC",
+    "best_tournament_date": null
   },
   {
     "species": "cresselia",
@@ -829,7 +1033,11 @@
     "era_dominance": 14.475971327939211,
     "top_cut_rate": 0.8877805486284289,
     "consistency": 7.160714285714286,
-    "rank": 52
+    "rank": 52,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "100",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "lunala",
@@ -845,7 +1053,11 @@
     "era_dominance": 15.880934281356941,
     "top_cut_rate": 0.5898617511520737,
     "consistency": 1.3151515151515152,
-    "rank": 53
+    "rank": 53,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "116",
+    "best_tournament_name": "Regional Memphis, TN",
+    "best_tournament_date": null
   },
   {
     "species": "smeargle",
@@ -861,7 +1073,11 @@
     "era_dominance": 10.508820175143294,
     "top_cut_rate": 0.7023809523809523,
     "consistency": 2.1538461538461537,
-    "rank": 54
+    "rank": 54,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "113",
+    "best_tournament_name": "US Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "kangaskhan-mega",
@@ -877,7 +1093,11 @@
     "era_dominance": 27.38406794243347,
     "top_cut_rate": 0.9343832020997376,
     "consistency": 1.190625,
-    "rank": 55
+    "rank": 55,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "103",
+    "best_tournament_name": "Special Event CR",
+    "best_tournament_date": null
   },
   {
     "species": "groudon-primal",
@@ -893,7 +1113,11 @@
     "era_dominance": 71.55560172872921,
     "top_cut_rate": 0.9102244389027432,
     "consistency": 1.0,
-    "rank": 56
+    "rank": 56,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "110",
+    "best_tournament_name": "German Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "iron-bundle",
@@ -909,7 +1133,11 @@
     "era_dominance": 9.147126196249262,
     "top_cut_rate": 0.6552567237163814,
     "consistency": 2.8402777777777777,
-    "rank": 57
+    "rank": 57,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "304",
+    "best_tournament_name": "Regional Hartford, CT",
+    "best_tournament_date": null
   },
   {
     "species": "zacian-crowned",
@@ -925,7 +1153,11 @@
     "era_dominance": 62.65082311975696,
     "top_cut_rate": 0.704954954954955,
     "consistency": 1.0,
-    "rank": 58
+    "rank": 58,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "276",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "talonflame",
@@ -941,7 +1173,11 @@
     "era_dominance": 7.572201723997711,
     "top_cut_rate": 0.6751269035532995,
     "consistency": 5.96969696969697,
-    "rank": 59
+    "rank": 59,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "135",
+    "best_tournament_name": "Regional Adelaide",
+    "best_tournament_date": null
   },
   {
     "species": "sinistcha",
@@ -957,7 +1193,11 @@
     "era_dominance": 8.32253304584396,
     "top_cut_rate": 0.39400921658986177,
     "consistency": 2.2962962962962963,
-    "rank": 60
+    "rank": 60,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "433",
+    "best_tournament_name": "Special Event Lima",
+    "best_tournament_date": null
   },
   {
     "species": "ogerpon-cornerstone",
@@ -973,7 +1213,11 @@
     "era_dominance": 13.295419898581164,
     "top_cut_rate": 0.49076517150395776,
     "consistency": 1.2804054054054055,
-    "rank": 61
+    "rank": 61,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "333",
+    "best_tournament_name": "Regional Indianapolis",
+    "best_tournament_date": null
   },
   {
     "species": "roaring-moon",
@@ -989,7 +1233,11 @@
     "era_dominance": 7.463434996101219,
     "top_cut_rate": 0.6302521008403361,
     "consistency": 1.1333333333333333,
-    "rank": 62
+    "rank": 62,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "310",
+    "best_tournament_name": "Special Event Utrecht",
+    "best_tournament_date": null
   },
   {
     "species": "celesteela",
@@ -1005,7 +1253,11 @@
     "era_dominance": 12.211515149700512,
     "top_cut_rate": 0.9657794676806084,
     "consistency": 5.479166666666667,
-    "rank": 63
+    "rank": 63,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "101",
+    "best_tournament_name": "Special Event EC",
+    "best_tournament_date": null
   },
   {
     "species": "salamence-mega",
@@ -1021,7 +1273,11 @@
     "era_dominance": 27.648858184723796,
     "top_cut_rate": 0.9247648902821317,
     "consistency": 1.0633333333333332,
-    "rank": 64
+    "rank": 64,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "110",
+    "best_tournament_name": "German Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "gastrodon",
@@ -1037,7 +1293,11 @@
     "era_dominance": 8.051206990703093,
     "top_cut_rate": 0.7151335311572701,
     "consistency": 6.127272727272727,
-    "rank": 65
+    "rank": 65,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "106",
+    "best_tournament_name": "Special Event PE",
+    "best_tournament_date": null
   },
   {
     "species": "arcanine-hisui",
@@ -1053,7 +1313,11 @@
     "era_dominance": 8.14775834316486,
     "top_cut_rate": 0.4767123287671233,
     "consistency": 1.336996336996337,
-    "rank": 66
+    "rank": 66,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "325",
+    "best_tournament_name": "Regional Sacramento",
+    "best_tournament_date": null
   },
   {
     "species": "gyarados",
@@ -1069,7 +1333,11 @@
     "era_dominance": 5.760614609649913,
     "top_cut_rate": 0.7129032258064516,
     "consistency": 8.857142857142858,
-    "rank": 67
+    "rank": 67,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "142",
+    "best_tournament_name": "Regional Auckland",
+    "best_tournament_date": null
   },
   {
     "species": "venusaur",
@@ -1085,7 +1353,11 @@
     "era_dominance": 9.647877818224154,
     "top_cut_rate": 0.5723270440251572,
     "consistency": 9.9375,
-    "rank": 68
+    "rank": 68,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "119",
+    "best_tournament_name": "Regional Anaheim, CA",
+    "best_tournament_date": null
   },
   {
     "species": "floette-eternal",
@@ -1101,7 +1373,11 @@
     "era_dominance": 15.642592071696235,
     "top_cut_rate": 0.30193905817174516,
     "consistency": 0.707843137254902,
-    "rank": 69
+    "rank": 69,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "434",
+    "best_tournament_name": "Regional Indianapolis, IN",
+    "best_tournament_date": null
   },
   {
     "species": "groudon",
@@ -1117,7 +1393,11 @@
     "era_dominance": 14.42174762003546,
     "top_cut_rate": 0.6610738255033557,
     "consistency": 3.311111111111111,
-    "rank": 70
+    "rank": 70,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "119",
+    "best_tournament_name": "Regional Anaheim, CA",
+    "best_tournament_date": null
   },
   {
     "species": "maushold",
@@ -1133,7 +1413,11 @@
     "era_dominance": 6.344041356552277,
     "top_cut_rate": 0.5,
     "consistency": 9.485714285714286,
-    "rank": 71
+    "rank": 71,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "308",
+    "best_tournament_name": "Regional Perth",
+    "best_tournament_date": null
   },
   {
     "species": "koraidon",
@@ -1149,7 +1433,11 @@
     "era_dominance": 19.836883545625966,
     "top_cut_rate": 0.42160278745644597,
     "consistency": 1.0,
-    "rank": 72
+    "rank": 72,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "384",
+    "best_tournament_name": "Regional Fortaleza",
+    "best_tournament_date": null
   },
   {
     "species": "ting-lu",
@@ -1165,7 +1453,11 @@
     "era_dominance": 9.495675396090679,
     "top_cut_rate": 0.6269230769230769,
     "consistency": 2.5,
-    "rank": 73
+    "rank": 73,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "305",
+    "best_tournament_name": "Regional Milwaukee, WI",
+    "best_tournament_date": null
   },
   {
     "species": "raichu",
@@ -1181,7 +1473,11 @@
     "era_dominance": 6.830536549713648,
     "top_cut_rate": 0.3547400611620795,
     "consistency": 8.175,
-    "rank": 74
+    "rank": 74,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "123",
+    "best_tournament_name": "Regional Greensboro, NC",
+    "best_tournament_date": null
   },
   {
     "species": "sylveon",
@@ -1197,7 +1493,11 @@
     "era_dominance": 7.107369279478731,
     "top_cut_rate": 0.508833922261484,
     "consistency": 7.075,
-    "rank": 75
+    "rank": 75,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "139",
+    "best_tournament_name": "Regional Perth",
+    "best_tournament_date": null
   },
   {
     "species": "salamence",
@@ -1213,7 +1513,11 @@
     "era_dominance": 6.589074077057156,
     "top_cut_rate": 0.5387323943661971,
     "consistency": 8.114285714285714,
-    "rank": 76
+    "rank": 76,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "267",
+    "best_tournament_name": "German Nationals 2014",
+    "best_tournament_date": null
   },
   {
     "species": "terapagos",
@@ -1229,7 +1533,11 @@
     "era_dominance": 18.72699717171423,
     "top_cut_rate": 0.5381526104417671,
     "consistency": 1.0,
-    "rank": 77
+    "rank": 77,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "433",
+    "best_tournament_name": "Special Event Lima",
+    "best_tournament_date": null
   },
   {
     "species": "metagross-mega",
@@ -1245,7 +1553,11 @@
     "era_dominance": 18.217202532522567,
     "top_cut_rate": 0.943502824858757,
     "consistency": 4.538461538461538,
-    "rank": 78
+    "rank": 78,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "102",
+    "best_tournament_name": "Special Event PY",
+    "best_tournament_date": null
   },
   {
     "species": "tatsugiri",
@@ -1261,7 +1573,11 @@
     "era_dominance": 4.7375541081839545,
     "top_cut_rate": 0.5145985401459854,
     "consistency": 1.1229508196721312,
-    "rank": 79
+    "rank": 79,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "297",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "zapdos",
@@ -1277,7 +1593,11 @@
     "era_dominance": 11.881376358876441,
     "top_cut_rate": 0.9195979899497487,
     "consistency": 9.95,
-    "rank": 80
+    "rank": 80,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "102",
+    "best_tournament_name": "Special Event PY",
+    "best_tournament_date": null
   },
   {
     "species": "glimmora",
@@ -1293,7 +1613,11 @@
     "era_dominance": 3.991357653258029,
     "top_cut_rate": 0.5070921985815603,
     "consistency": 1.8431372549019607,
-    "rank": 81
+    "rank": 81,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "344",
+    "best_tournament_name": "Regional Curitiba",
+    "best_tournament_date": null
   },
   {
     "species": "kyogre-primal",
@@ -1309,7 +1633,11 @@
     "era_dominance": 41.29945623094589,
     "top_cut_rate": 0.9173913043478261,
     "consistency": 1.0,
-    "rank": 82
+    "rank": 82,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "112",
+    "best_tournament_name": "UK Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "clefairy",
@@ -1325,7 +1653,11 @@
     "era_dominance": 4.47484789072464,
     "top_cut_rate": 0.6666666666666666,
     "consistency": 4.0,
-    "rank": 83
+    "rank": 83,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "192",
+    "best_tournament_name": "Korean Winter League 2018",
+    "best_tournament_date": null
   },
   {
     "species": "mimikyu",
@@ -1341,7 +1673,11 @@
     "era_dominance": 4.253430021564145,
     "top_cut_rate": 0.8465608465608465,
     "consistency": 2.7,
-    "rank": 84
+    "rank": 84,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "18",
+    "best_tournament_name": "Special Event Torino",
+    "best_tournament_date": null
   },
   {
     "species": "nihilego",
@@ -1357,7 +1693,11 @@
     "era_dominance": 12.001754884828385,
     "top_cut_rate": 0.961038961038961,
     "consistency": 3.2083333333333335,
-    "rank": 85
+    "rank": 85,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "106",
+    "best_tournament_name": "Special Event PE",
+    "best_tournament_date": null
   },
   {
     "species": "tapu-bulu",
@@ -1373,7 +1713,11 @@
     "era_dominance": 12.034072769454122,
     "top_cut_rate": 1.0,
     "consistency": 0.7342995169082126,
-    "rank": 86
+    "rank": 86,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "101",
+    "best_tournament_name": "Special Event EC",
+    "best_tournament_date": null
   },
   {
     "species": "great-tusk",
@@ -1389,7 +1733,11 @@
     "era_dominance": 9.003864510010574,
     "top_cut_rate": 0.7259615384615384,
     "consistency": 11.555555555555555,
-    "rank": 87
+    "rank": 87,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "300",
+    "best_tournament_name": "Regional Vancouver, BC",
+    "best_tournament_date": null
   },
   {
     "species": "dragapult",
@@ -1405,7 +1753,11 @@
     "era_dominance": 9.749791064343759,
     "top_cut_rate": 0.37809187279151946,
     "consistency": 15.722222222222221,
-    "rank": 88
+    "rank": 88,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "302",
+    "best_tournament_name": "Regional Fort Wayne, IN",
+    "best_tournament_date": null
   },
   {
     "species": "gengar-mega",
@@ -1421,7 +1773,11 @@
     "era_dominance": 14.018934125537633,
     "top_cut_rate": 0.9256756756756757,
     "consistency": 2.176470588235294,
-    "rank": 89
+    "rank": 89,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "125",
+    "best_tournament_name": "Regional Daytona, FL",
+    "best_tournament_date": null
   },
   {
     "species": "charizard-mega-y",
@@ -1437,7 +1793,11 @@
     "era_dominance": 15.286171843339423,
     "top_cut_rate": 0.9673202614379085,
     "consistency": 2.217391304347826,
-    "rank": 90
+    "rank": 90,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "100",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "milotic",
@@ -1453,7 +1813,11 @@
     "era_dominance": 6.090957772499588,
     "top_cut_rate": 0.5459183673469388,
     "consistency": 7.0,
-    "rank": 91
+    "rank": 91,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "132",
+    "best_tournament_name": "Dreamhack Valencia",
+    "best_tournament_date": null
   },
   {
     "species": "palafin",
@@ -1469,7 +1833,11 @@
     "era_dominance": 5.541370704761894,
     "top_cut_rate": 0.6243386243386243,
     "consistency": 2.4387096774193546,
-    "rank": 92
+    "rank": 92,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "298",
+    "best_tournament_name": "Regional Orlando, FL",
+    "best_tournament_date": null
   },
   {
     "species": "rayquaza-mega",
@@ -1485,7 +1853,11 @@
     "era_dominance": 31.076740602725202,
     "top_cut_rate": 0.8245614035087719,
     "consistency": 1.0,
-    "rank": 93
+    "rank": 93,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "1",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "kommo-o",
@@ -1501,7 +1873,11 @@
     "era_dominance": 4.447461350247513,
     "top_cut_rate": 0.5388349514563107,
     "consistency": 2.575,
-    "rank": 94
+    "rank": 94,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "183",
+    "best_tournament_name": "Special Event Guatemala",
+    "best_tournament_date": null
   },
   {
     "species": "gothitelle",
@@ -1517,7 +1893,11 @@
     "era_dominance": 5.153320199216205,
     "top_cut_rate": 0.7625,
     "consistency": 6.666666666666667,
-    "rank": 95
+    "rank": 95,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "105",
+    "best_tournament_name": "Special Event AR",
+    "best_tournament_date": null
   },
   {
     "species": "excadrill",
@@ -1533,7 +1913,11 @@
     "era_dominance": 7.417263366438276,
     "top_cut_rate": 0.43621399176954734,
     "consistency": 6.942857142857143,
-    "rank": 96
+    "rank": 96,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "147",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "primarina",
@@ -1549,7 +1933,11 @@
     "era_dominance": 8.451417792079164,
     "top_cut_rate": 0.35802469135802467,
     "consistency": 12.15,
-    "rank": 97
+    "rank": 97,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "323",
+    "best_tournament_name": "Players Cup 1 Global Finals",
+    "best_tournament_date": null
   },
   {
     "species": "politoed",
@@ -1565,7 +1953,11 @@
     "era_dominance": 4.4224636049061115,
     "top_cut_rate": 0.618421052631579,
     "consistency": 1.7272727272727273,
-    "rank": 98
+    "rank": 98,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "107",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "aegislash",
@@ -1581,7 +1973,11 @@
     "era_dominance": 7.734442015424171,
     "top_cut_rate": 0.8192771084337349,
     "consistency": 3.9523809523809526,
-    "rank": 99
+    "rank": 99,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "1",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "togekiss",
@@ -1597,7 +1993,11 @@
     "era_dominance": 15.499030609610003,
     "top_cut_rate": 0.461864406779661,
     "consistency": 15.733333333333333,
-    "rank": 100
+    "rank": 100,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "111",
+    "best_tournament_name": "Italian Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "yveltal",
@@ -1613,7 +2013,11 @@
     "era_dominance": 10.814703367009004,
     "top_cut_rate": 0.7696969696969697,
     "consistency": 1.5714285714285714,
-    "rank": 101
+    "rank": 101,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "110",
+    "best_tournament_name": "German Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "ferrothorn",
@@ -1629,7 +2033,11 @@
     "era_dominance": 5.036581497815654,
     "top_cut_rate": 0.8819875776397516,
     "consistency": 1.5333333333333334,
-    "rank": 102
+    "rank": 102,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "103",
+    "best_tournament_name": "Special Event CR",
+    "best_tournament_date": null
   },
   {
     "species": "brute-bonnet",
@@ -1645,7 +2053,11 @@
     "era_dominance": 5.210555601505542,
     "top_cut_rate": 0.49390243902439024,
     "consistency": 2.2777777777777777,
-    "rank": 103
+    "rank": 103,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "394",
+    "best_tournament_name": "Regional Atlanta",
+    "best_tournament_date": null
   },
   {
     "species": "electabuzz",
@@ -1661,7 +2073,11 @@
     "era_dominance": 26.2525050459718,
     "top_cut_rate": 0.43258426966292135,
     "consistency": 1.956043956043956,
-    "rank": 104
+    "rank": 104,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "365",
+    "best_tournament_name": "Regional Sacramento",
+    "best_tournament_date": null
   },
   {
     "species": "indeedee",
@@ -1677,7 +2093,11 @@
     "era_dominance": 13.079451500043934,
     "top_cut_rate": 0.4301675977653631,
     "consistency": 4.837837837837838,
-    "rank": 105
+    "rank": 105,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "365",
+    "best_tournament_name": "Regional Sacramento",
+    "best_tournament_date": null
   },
   {
     "species": "araquanid",
@@ -1693,7 +2113,11 @@
     "era_dominance": 4.587872035960904,
     "top_cut_rate": 0.8974358974358975,
     "consistency": 5.85,
-    "rank": 106
+    "rank": 106,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "11",
+    "best_tournament_name": "Grand Open Milan",
+    "best_tournament_date": null
   },
   {
     "species": "baxcalibur",
@@ -1709,7 +2133,11 @@
     "era_dominance": 3.0373177959257127,
     "top_cut_rate": 0.6024096385542169,
     "consistency": 1.5961538461538463,
-    "rank": 107
+    "rank": 107,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "296",
+    "best_tournament_name": "Regional San Diego, CA",
+    "best_tournament_date": null
   },
   {
     "species": "weezing-galar",
@@ -1725,7 +2153,11 @@
     "era_dominance": 4.594084135744761,
     "top_cut_rate": 0.46629213483146065,
     "consistency": 1.1866666666666668,
-    "rank": 108
+    "rank": 108,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "395",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "muk-alola",
@@ -1741,7 +2173,11 @@
     "era_dominance": 17.380536471952087,
     "top_cut_rate": 1.0,
     "consistency": 1.9833333333333334,
-    "rank": 109
+    "rank": 109,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "17",
+    "best_tournament_name": "Special Event Bilbao",
+    "best_tournament_date": null
   },
   {
     "species": "regieleki",
@@ -1757,7 +2193,11 @@
     "era_dominance": 12.193772364419148,
     "top_cut_rate": 0.6949152542372882,
     "consistency": 9.833333333333334,
-    "rank": 110
+    "rank": 110,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "276",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "gigalith",
@@ -1773,7 +2213,11 @@
     "era_dominance": 17.204198081986718,
     "top_cut_rate": 1.0,
     "consistency": 59.5,
-    "rank": 111
+    "rank": 111,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "162",
+    "best_tournament_name": "Special Event Singapore",
+    "best_tournament_date": null
   },
   {
     "species": "hydreigon",
@@ -1789,7 +2233,11 @@
     "era_dominance": 4.810543286267591,
     "top_cut_rate": 0.610062893081761,
     "consistency": 4.416666666666667,
-    "rank": 112
+    "rank": 112,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "262",
+    "best_tournament_name": "Italy Nationals 2013",
+    "best_tournament_date": null
   },
   {
     "species": "stakataka",
@@ -1805,7 +2253,11 @@
     "era_dominance": 10.379136478549269,
     "top_cut_rate": 0.8317757009345794,
     "consistency": 2.4318181818181817,
-    "rank": 113
+    "rank": 113,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "100",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "iron-crown",
@@ -1821,7 +2273,11 @@
     "era_dominance": 9.32604774971882,
     "top_cut_rate": 0.39864864864864863,
     "consistency": 3.8947368421052633,
-    "rank": 114
+    "rank": 114,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "385",
+    "best_tournament_name": "Regional Monterrey",
+    "best_tournament_date": null
   },
   {
     "species": "rotom-wash",
@@ -1837,7 +2293,11 @@
     "era_dominance": 5.478945842852091,
     "top_cut_rate": 0.7025316455696202,
     "consistency": 4.9375,
-    "rank": 115
+    "rank": 115,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "1",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "armarouge",
@@ -1853,7 +2313,11 @@
     "era_dominance": 2.6876858180197263,
     "top_cut_rate": 0.5365853658536586,
     "consistency": 1.64,
-    "rank": 116
+    "rank": 116,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "297",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "corviknight",
@@ -1869,7 +2333,11 @@
     "era_dominance": 3.5292021238956495,
     "top_cut_rate": 0.4935897435897436,
     "consistency": 1.7142857142857142,
-    "rank": 117
+    "rank": 117,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "236",
+    "best_tournament_name": "Regional Perth",
+    "best_tournament_date": null
   },
   {
     "species": "marowak-alola",
@@ -1885,7 +2353,11 @@
     "era_dominance": 14.973809152763472,
     "top_cut_rate": 1.0,
     "consistency": 23.5,
-    "rank": 118
+    "rank": 118,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "171",
+    "best_tournament_name": "Special Event San Jos\u00e9",
+    "best_tournament_date": null
   },
   {
     "species": "scream-tail",
@@ -1901,7 +2373,11 @@
     "era_dominance": 3.7361505596733773,
     "top_cut_rate": 0.6857142857142857,
     "consistency": 3.5,
-    "rank": 119
+    "rank": 119,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "298",
+    "best_tournament_name": "Regional Orlando, FL",
+    "best_tournament_date": null
   },
   {
     "species": "gengar",
@@ -1917,7 +2393,11 @@
     "era_dominance": 3.4551757617909913,
     "top_cut_rate": 0.5151515151515151,
     "consistency": 3.7714285714285714,
-    "rank": 120
+    "rank": 120,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "120",
+    "best_tournament_name": "Regional Dallas, TX",
+    "best_tournament_date": null
   },
   {
     "species": "ditto",
@@ -1933,7 +2413,11 @@
     "era_dominance": 4.569840506525523,
     "top_cut_rate": 0.5537190082644629,
     "consistency": 2.5473684210526315,
-    "rank": 121
+    "rank": 121,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "134",
+    "best_tournament_name": "Special Event Cannes",
+    "best_tournament_date": null
   },
   {
     "species": "staraptor",
@@ -1949,7 +2433,11 @@
     "era_dominance": 7.058791089449316,
     "top_cut_rate": 0.3381294964028777,
     "consistency": 15.444444444444445,
-    "rank": 122
+    "rank": 122,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "164",
+    "best_tournament_name": "Australian Nationals 2014",
+    "best_tournament_date": null
   },
   {
     "species": "bronzong",
@@ -1965,7 +2453,11 @@
     "era_dominance": 9.288560325893107,
     "top_cut_rate": 0.7079646017699115,
     "consistency": 7.533333333333333,
-    "rank": 123
+    "rank": 123,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "137",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "gouging-fire",
@@ -1981,7 +2473,11 @@
     "era_dominance": 7.431341384199245,
     "top_cut_rate": 0.48031496062992124,
     "consistency": 7.055555555555555,
-    "rank": 124
+    "rank": 124,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "331",
+    "best_tournament_name": "Regional Vancouver",
+    "best_tournament_date": null
   },
   {
     "species": "entei",
@@ -1997,7 +2493,11 @@
     "era_dominance": 4.157920735786335,
     "top_cut_rate": 0.4954954954954955,
     "consistency": 3.264705882352941,
-    "rank": 125
+    "rank": 125,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "328",
+    "best_tournament_name": "Regional Portland",
+    "best_tournament_date": null
   },
   {
     "species": "scrafty",
@@ -2013,7 +2513,11 @@
     "era_dominance": 5.026285873798499,
     "top_cut_rate": 0.8252427184466019,
     "consistency": 1.2261904761904763,
-    "rank": 126
+    "rank": 126,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "100",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "regidrago",
@@ -2029,7 +2533,11 @@
     "era_dominance": 5.377051862701823,
     "top_cut_rate": 0.5576923076923077,
     "consistency": 2.0392156862745097,
-    "rank": 127
+    "rank": 127,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "418",
+    "best_tournament_name": "Regional Sydney",
+    "best_tournament_date": null
   },
   {
     "species": "hatterene",
@@ -2045,7 +2553,11 @@
     "era_dominance": 2.729551641402433,
     "top_cut_rate": 0.417910447761194,
     "consistency": 4.962962962962963,
-    "rank": 128
+    "rank": 128,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "216",
+    "best_tournament_name": "Regional Malm\u00f6",
+    "best_tournament_date": null
   },
   {
     "species": "ludicolo",
@@ -2061,7 +2573,11 @@
     "era_dominance": 5.050458657523278,
     "top_cut_rate": 0.9036144578313253,
     "consistency": 3.4583333333333335,
-    "rank": 129
+    "rank": 129,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "101",
+    "best_tournament_name": "Special Event EC",
+    "best_tournament_date": null
   },
   {
     "species": "aerodactyl",
@@ -2077,7 +2593,11 @@
     "era_dominance": 3.55661834771377,
     "top_cut_rate": 0.421875,
     "consistency": 1.8285714285714285,
-    "rank": 130
+    "rank": 130,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "436",
+    "best_tournament_name": "NAIC 2026, New Orleans",
+    "best_tournament_date": null
   },
   {
     "species": "metagross",
@@ -2093,7 +2613,11 @@
     "era_dominance": 4.099285504740627,
     "top_cut_rate": 0.8484848484848485,
     "consistency": 8.25,
-    "rank": 131
+    "rank": 131,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "15",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "mudsdale",
@@ -2109,7 +2633,11 @@
     "era_dominance": 9.0424952066763,
     "top_cut_rate": 0.8023255813953488,
     "consistency": 21.5,
-    "rank": 132
+    "rank": 132,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "14",
+    "best_tournament_name": "Special Event Madrid",
+    "best_tournament_date": null
   },
   {
     "species": "delphox",
@@ -2125,7 +2653,11 @@
     "era_dominance": 4.130104683802574,
     "top_cut_rate": 0.29850746268656714,
     "consistency": 1.4565217391304348,
-    "rank": 133
+    "rank": 133,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "435",
+    "best_tournament_name": "Special Event Turin",
+    "best_tournament_date": null
   },
   {
     "species": "mawile-mega",
@@ -2141,7 +2673,11 @@
     "era_dominance": 6.416671544662433,
     "top_cut_rate": 0.9479166666666666,
     "consistency": 1.0666666666666667,
-    "rank": 134
+    "rank": 134,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "108",
+    "best_tournament_name": "Special Event AR",
+    "best_tournament_date": null
   },
   {
     "species": "jumpluff",
@@ -2157,7 +2693,11 @@
     "era_dominance": 3.1430496954125844,
     "top_cut_rate": 0.5760869565217391,
     "consistency": 2.0444444444444443,
-    "rank": 135
+    "rank": 135,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "110",
+    "best_tournament_name": "German Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "froslass",
@@ -2173,7 +2713,11 @@
     "era_dominance": 7.533740371980098,
     "top_cut_rate": 0.275,
     "consistency": 1.0714285714285714,
-    "rank": 136
+    "rank": 136,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "447",
+    "best_tournament_name": "Regional Puebla",
+    "best_tournament_date": null
   },
   {
     "species": "togedemaru",
@@ -2189,7 +2733,11 @@
     "era_dominance": 4.241876286477068,
     "top_cut_rate": 0.927536231884058,
     "consistency": 2.4642857142857144,
-    "rank": 137
+    "rank": 137,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "144",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "conkeldurr",
@@ -2205,7 +2753,11 @@
     "era_dominance": 8.29061965299612,
     "top_cut_rate": 0.6588235294117647,
     "consistency": 4.25,
-    "rank": 138
+    "rank": 138,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "151",
+    "best_tournament_name": "2015 Italy Nationals",
+    "best_tournament_date": null
   },
   {
     "species": "drifblim",
@@ -2221,7 +2773,11 @@
     "era_dominance": 3.968579120748494,
     "top_cut_rate": 0.9393939393939394,
     "consistency": 4.4,
-    "rank": 139
+    "rank": 139,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "10",
+    "best_tournament_name": "Special Event Treviso",
+    "best_tournament_date": null
   },
   {
     "species": "xurkitree",
@@ -2237,7 +2793,11 @@
     "era_dominance": 5.966162194135086,
     "top_cut_rate": 1.0,
     "consistency": 1.0,
-    "rank": 140
+    "rank": 140,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "157",
+    "best_tournament_name": "Special Event Taiwan",
+    "best_tournament_date": null
   },
   {
     "species": "crobat",
@@ -2253,7 +2813,11 @@
     "era_dominance": 10.479706315875921,
     "top_cut_rate": 0.9024390243902439,
     "consistency": 4.205128205128205,
-    "rank": 141
+    "rank": 141,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "116",
+    "best_tournament_name": "Regional Memphis, TN",
+    "best_tournament_date": null
   },
   {
     "species": "typhlosion-hisui",
@@ -2269,7 +2833,11 @@
     "era_dominance": 14.095779627553728,
     "top_cut_rate": 0.4444444444444444,
     "consistency": 90.0,
-    "rank": 142
+    "rank": 142,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "409",
+    "best_tournament_name": "LAIC 2025",
+    "best_tournament_date": null
   },
   {
     "species": "azumarill",
@@ -2285,7 +2853,11 @@
     "era_dominance": 3.511064591741703,
     "top_cut_rate": 0.8313253012048193,
     "consistency": 8.3,
-    "rank": 143
+    "rank": 143,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "192",
+    "best_tournament_name": "Korean Winter League 2018",
+    "best_tournament_date": null
   },
   {
     "species": "magmar",
@@ -2301,7 +2873,11 @@
     "era_dominance": 13.567437233712493,
     "top_cut_rate": 0.4835164835164835,
     "consistency": 30.333333333333332,
-    "rank": 144
+    "rank": 144,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "370",
+    "best_tournament_name": "Regional Lille",
+    "best_tournament_date": null
   },
   {
     "species": "rotom-heat",
@@ -2317,7 +2893,11 @@
     "era_dominance": 4.975702456884866,
     "top_cut_rate": 0.7738095238095238,
     "consistency": 5.6,
-    "rank": 145
+    "rank": 145,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "114",
+    "best_tournament_name": "NAIC 2018, Columbus",
+    "best_tournament_date": null
   },
   {
     "species": "murkrow",
@@ -2333,7 +2913,11 @@
     "era_dominance": 2.2510057385276396,
     "top_cut_rate": 0.5764705882352941,
     "consistency": 4.857142857142857,
-    "rank": 146
+    "rank": 146,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "131",
+    "best_tournament_name": "Regional Bristol",
+    "best_tournament_date": null
   },
   {
     "species": "gardevoir-mega",
@@ -2349,7 +2933,11 @@
     "era_dominance": 8.334638857411466,
     "top_cut_rate": 0.9818181818181818,
     "consistency": 1.375,
-    "rank": 147
+    "rank": 147,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "156",
+    "best_tournament_name": "Special Event MY",
+    "best_tournament_date": null
   },
   {
     "species": "mandibuzz",
@@ -2365,7 +2953,11 @@
     "era_dominance": 5.211932493899431,
     "top_cut_rate": 0.9649122807017544,
     "consistency": 9.5,
-    "rank": 148
+    "rank": 148,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "5",
+    "best_tournament_name": "Dreamhack Regionals 2017",
+    "best_tournament_date": null
   },
   {
     "species": "hitmontop",
@@ -2381,7 +2973,11 @@
     "era_dominance": 4.544687621073646,
     "top_cut_rate": 0.8375,
     "consistency": 2.6666666666666665,
-    "rank": 149
+    "rank": 149,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "236",
+    "best_tournament_name": "Regional Perth",
+    "best_tournament_date": null
   },
   {
     "species": "bisharp",
@@ -2397,7 +2993,11 @@
     "era_dominance": 4.798185357448505,
     "top_cut_rate": 0.9836065573770492,
     "consistency": 2.772727272727273,
-    "rank": 150
+    "rank": 150,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "151",
+    "best_tournament_name": "2015 Italy Nationals",
+    "best_tournament_date": null
   },
   {
     "species": "tatsugiri-droopy",
@@ -2413,7 +3013,11 @@
     "era_dominance": 1.727777754239182,
     "top_cut_rate": 0.5679012345679012,
     "consistency": 1.5,
-    "rank": 151
+    "rank": 151,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "298",
+    "best_tournament_name": "Regional Orlando, FL",
+    "best_tournament_date": null
   },
   {
     "species": "pheromosa",
@@ -2429,7 +3033,11 @@
     "era_dominance": 4.538682668238026,
     "top_cut_rate": 1.0,
     "consistency": 28.0,
-    "rank": 152
+    "rank": 152,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "21",
+    "best_tournament_name": "LAIC 2017, S\u00e3o Paulo",
+    "best_tournament_date": null
   },
   {
     "species": "kilowattrel",
@@ -2445,7 +3053,11 @@
     "era_dominance": 11.469438277915506,
     "top_cut_rate": 0.4027777777777778,
     "consistency": 1.945945945945946,
-    "rank": 153
+    "rank": 153,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "406",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "shedinja",
@@ -2461,7 +3073,11 @@
     "era_dominance": 9.892639840946853,
     "top_cut_rate": 0.6515151515151515,
     "consistency": 3.142857142857143,
-    "rank": 154
+    "rank": 154,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "134",
+    "best_tournament_name": "Special Event Cannes",
+    "best_tournament_date": null
   },
   {
     "species": "iron-treads",
@@ -2477,7 +3093,11 @@
     "era_dominance": 4.602878527010458,
     "top_cut_rate": 0.6,
     "consistency": 32.5,
-    "rank": 155
+    "rank": 155,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "393",
+    "best_tournament_name": "EUIC 2025, London",
+    "best_tournament_date": null
   },
   {
     "species": "golisopod",
@@ -2493,7 +3113,11 @@
     "era_dominance": 11.03132777745907,
     "top_cut_rate": 0.23809523809523808,
     "consistency": 21.0,
-    "rank": 156
+    "rank": 156,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "446",
+    "best_tournament_name": "Regional Nice",
+    "best_tournament_date": null
   },
   {
     "species": "hariyama",
@@ -2509,7 +3133,11 @@
     "era_dominance": 7.628381009132423,
     "top_cut_rate": 1.0,
     "consistency": 14.666666666666666,
-    "rank": 157
+    "rank": 157,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "173",
+    "best_tournament_name": "Regional Mexico",
+    "best_tournament_date": null
   },
   {
     "species": "persian-alola",
@@ -2525,7 +3153,11 @@
     "era_dominance": 3.0954630709498487,
     "top_cut_rate": 0.9361702127659575,
     "consistency": 2.611111111111111,
-    "rank": 158
+    "rank": 158,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "18",
+    "best_tournament_name": "Special Event Torino",
+    "best_tournament_date": null
   },
   {
     "species": "vivillon",
@@ -2541,7 +3173,11 @@
     "era_dominance": 3.332770861106163,
     "top_cut_rate": 0.41025641025641024,
     "consistency": 6.5,
-    "rank": 159
+    "rank": 159,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "446",
+    "best_tournament_name": "Regional Nice",
+    "best_tournament_date": null
   },
   {
     "species": "tsareena",
@@ -2557,7 +3193,11 @@
     "era_dominance": 3.1359268847962953,
     "top_cut_rate": 0.7169811320754716,
     "consistency": 4.416666666666667,
-    "rank": 160
+    "rank": 160,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "120",
+    "best_tournament_name": "Regional Dallas, TX",
+    "best_tournament_date": null
   },
   {
     "species": "zacian",
@@ -2573,7 +3213,11 @@
     "era_dominance": 4.26232200556348,
     "top_cut_rate": 0.3116883116883117,
     "consistency": 1.0,
-    "rank": 161
+    "rank": 161,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "334",
+    "best_tournament_name": "Regional Los Angeles",
+    "best_tournament_date": null
   },
   {
     "species": "tyranitar-mega",
@@ -2589,7 +3233,11 @@
     "era_dominance": 11.948038643846692,
     "top_cut_rate": 1.0,
     "consistency": 9.5,
-    "rank": 162
+    "rank": 162,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "132",
+    "best_tournament_name": "Dreamhack Valencia",
+    "best_tournament_date": null
   },
   {
     "species": "meowscarada",
@@ -2605,7 +3253,11 @@
     "era_dominance": 2.8829237437042443,
     "top_cut_rate": 0.7377049180327869,
     "consistency": 3.05,
-    "rank": 163
+    "rank": 163,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "296",
+    "best_tournament_name": "Regional San Diego, CA",
+    "best_tournament_date": null
   },
   {
     "species": "lilligant-hisui",
@@ -2621,7 +3273,11 @@
     "era_dominance": 3.112505584582306,
     "top_cut_rate": 0.38461538461538464,
     "consistency": 5.777777777777778,
-    "rank": 164
+    "rank": 164,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "346",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "duraludon",
@@ -2637,7 +3293,11 @@
     "era_dominance": 25.275366583778034,
     "top_cut_rate": 0.3058823529411765,
     "consistency": 1.0,
-    "rank": 165
+    "rank": 165,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "210",
+    "best_tournament_name": "OCIC 2020, Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "dusclops",
@@ -2653,7 +3313,11 @@
     "era_dominance": 4.76596624585987,
     "top_cut_rate": 0.49295774647887325,
     "consistency": 5.916666666666667,
-    "rank": 166
+    "rank": 166,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "216",
+    "best_tournament_name": "Regional Malm\u00f6",
+    "best_tournament_date": null
   },
   {
     "species": "manectric-mega",
@@ -2669,7 +3333,11 @@
     "era_dominance": 6.798446674042011,
     "top_cut_rate": 0.9791666666666666,
     "consistency": 9.6,
-    "rank": 167
+    "rank": 167,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "101",
+    "best_tournament_name": "Special Event EC",
+    "best_tournament_date": null
   },
   {
     "species": "buzzwole",
@@ -2685,7 +3353,11 @@
     "era_dominance": 6.545079298337854,
     "top_cut_rate": 1.0,
     "consistency": 1.0,
-    "rank": 168
+    "rank": 168,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "13",
+    "best_tournament_name": "Regional Birmingham",
+    "best_tournament_date": null
   },
   {
     "species": "venusaur-mega",
@@ -2701,7 +3373,11 @@
     "era_dominance": 4.718424883157436,
     "top_cut_rate": 0.9259259259259259,
     "consistency": 1.2857142857142858,
-    "rank": 169
+    "rank": 169,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "149",
+    "best_tournament_name": "2015 German Nationals",
+    "best_tournament_date": null
   },
   {
     "species": "suicune",
@@ -2717,7 +3393,11 @@
     "era_dominance": 4.902469057689172,
     "top_cut_rate": 0.9183673469387755,
     "consistency": 6.533333333333333,
-    "rank": 170
+    "rank": 170,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "102",
+    "best_tournament_name": "Special Event PY",
+    "best_tournament_date": null
   },
   {
     "species": "golduck",
@@ -2733,7 +3413,11 @@
     "era_dominance": 6.337885761469881,
     "top_cut_rate": 1.0,
     "consistency": 1.9047619047619047,
-    "rank": 171
+    "rank": 171,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "15",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "terrakion",
@@ -2749,7 +3433,11 @@
     "era_dominance": 5.133510894645913,
     "top_cut_rate": 0.9591836734693877,
     "consistency": 5.444444444444445,
-    "rank": 172
+    "rank": 172,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "152",
+    "best_tournament_name": "Regional Sutton Coldfield",
+    "best_tournament_date": null
   },
   {
     "species": "braviary",
@@ -2765,7 +3453,11 @@
     "era_dominance": 4.246990730563419,
     "top_cut_rate": 0.8222222222222222,
     "consistency": 1.1538461538461537,
-    "rank": 173
+    "rank": 173,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "158",
+    "best_tournament_name": "Regional Hong Kong",
+    "best_tournament_date": null
   },
   {
     "species": "palkia",
@@ -2781,7 +3473,11 @@
     "era_dominance": 16.44811839040866,
     "top_cut_rate": 0.7017543859649122,
     "consistency": 19.0,
-    "rank": 174
+    "rank": 174,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "284",
+    "best_tournament_name": "Regional Perth",
+    "best_tournament_date": null
   },
   {
     "species": "gardevoir",
@@ -2797,7 +3493,11 @@
     "era_dominance": 4.064954327503203,
     "top_cut_rate": 0.352112676056338,
     "consistency": 7.888888888888889,
-    "rank": 175
+    "rank": 175,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "53",
+    "best_tournament_name": "World Championships 2014",
+    "best_tournament_date": null
   },
   {
     "species": "breloom",
@@ -2813,7 +3513,11 @@
     "era_dominance": 5.158258657940364,
     "top_cut_rate": 0.9555555555555556,
     "consistency": 7.5,
-    "rank": 176
+    "rank": 176,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "153",
+    "best_tournament_name": "Regional Rome",
+    "best_tournament_date": null
   },
   {
     "species": "ho-oh",
@@ -2829,7 +3533,11 @@
     "era_dominance": 2.8180764011659165,
     "top_cut_rate": 0.7037037037037037,
     "consistency": 3.857142857142857,
-    "rank": 177
+    "rank": 177,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "123",
+    "best_tournament_name": "Regional Greensboro, NC",
+    "best_tournament_date": null
   },
   {
     "species": "krookodile",
@@ -2845,7 +3553,11 @@
     "era_dominance": 5.990166353159808,
     "top_cut_rate": 1.0,
     "consistency": 35.0,
-    "rank": 178
+    "rank": 178,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "31",
+    "best_tournament_name": "World Championships 2017",
+    "best_tournament_date": null
   },
   {
     "species": "gallade",
@@ -2861,7 +3573,11 @@
     "era_dominance": 3.8206878268043014,
     "top_cut_rate": 0.48148148148148145,
     "consistency": 27.0,
-    "rank": 179
+    "rank": 179,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "346",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "iron-jugulis",
@@ -2877,7 +3593,11 @@
     "era_dominance": 2.286207611268714,
     "top_cut_rate": 0.5098039215686274,
     "consistency": 1.1333333333333333,
-    "rank": 180
+    "rank": 180,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "306",
+    "best_tournament_name": "Regional Bochum",
+    "best_tournament_date": null
   },
   {
     "species": "latios",
@@ -2893,7 +3613,11 @@
     "era_dominance": 2.980697161266225,
     "top_cut_rate": 0.7560975609756098,
     "consistency": 1.8636363636363635,
-    "rank": 181
+    "rank": 181,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "153",
+    "best_tournament_name": "Regional Rome",
+    "best_tournament_date": null
   },
   {
     "species": "ceruledge",
@@ -2909,7 +3633,11 @@
     "era_dominance": 1.3853315009803715,
     "top_cut_rate": 0.45,
     "consistency": 1.5,
-    "rank": 182
+    "rank": 182,
+    "best_tournament_rank": 4,
+    "best_tournament_id": "317",
+    "best_tournament_name": "Special Event Caguas",
+    "best_tournament_date": null
   },
   {
     "species": "swampert",
@@ -2925,7 +3653,11 @@
     "era_dominance": 2.8771629302102184,
     "top_cut_rate": 0.3333333333333333,
     "consistency": 4.857142857142857,
-    "rank": 183
+    "rank": 183,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "450",
+    "best_tournament_name": "LAIC 2026",
+    "best_tournament_date": null
   },
   {
     "species": "clefable",
@@ -2941,7 +3673,11 @@
     "era_dominance": 4.332709842346508,
     "top_cut_rate": 0.39285714285714285,
     "consistency": 14.0,
-    "rank": 184
+    "rank": 184,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "379",
+    "best_tournament_name": "Special Event Lima",
+    "best_tournament_date": null
   },
   {
     "species": "flamigo",
@@ -2957,7 +3693,11 @@
     "era_dominance": 7.926415658972019,
     "top_cut_rate": 0.5348837209302325,
     "consistency": 17.2,
-    "rank": 185
+    "rank": 185,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "379",
+    "best_tournament_name": "Special Event Lima",
+    "best_tournament_date": null
   },
   {
     "species": "moltres-galar",
@@ -2973,7 +3713,11 @@
     "era_dominance": 2.6406423512430193,
     "top_cut_rate": 0.6326530612244898,
     "consistency": 3.0625,
-    "rank": 186
+    "rank": 186,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "287",
+    "best_tournament_name": "Special Event Milan",
+    "best_tournament_date": null
   },
   {
     "species": "rhyperior",
@@ -2989,7 +3733,11 @@
     "era_dominance": 19.894678099135945,
     "top_cut_rate": 0.2833333333333333,
     "consistency": 40.0,
-    "rank": 187
+    "rank": 187,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "216",
+    "best_tournament_name": "Regional Malm\u00f6",
+    "best_tournament_date": null
   },
   {
     "species": "toxicroak",
@@ -3005,7 +3753,11 @@
     "era_dominance": 7.7395779421754725,
     "top_cut_rate": 1.0,
     "consistency": 16.0,
-    "rank": 188
+    "rank": 188,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "115",
+    "best_tournament_name": "Regional Philadelphia, PA",
+    "best_tournament_date": null
   },
   {
     "species": "magnezone",
@@ -3021,7 +3773,11 @@
     "era_dominance": 5.052772944079564,
     "top_cut_rate": 1.0,
     "consistency": 10.8,
-    "rank": 189
+    "rank": 189,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "20",
+    "best_tournament_name": "OCIC 2017, Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "garganacl",
@@ -3037,7 +3793,11 @@
     "era_dominance": 1.7261081082938408,
     "top_cut_rate": 0.5909090909090909,
     "consistency": 1.4666666666666666,
-    "rank": 190
+    "rank": 190,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "296",
+    "best_tournament_name": "Regional San Diego, CA",
+    "best_tournament_date": null
   },
   {
     "species": "mienshao",
@@ -3053,7 +3813,11 @@
     "era_dominance": 3.8483162078082596,
     "top_cut_rate": 0.5789473684210527,
     "consistency": 6.333333333333333,
-    "rank": 191
+    "rank": 191,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "111",
+    "best_tournament_name": "Italian Nationals 2016",
+    "best_tournament_date": null
   },
   {
     "species": "scovillain",
@@ -3069,7 +3833,11 @@
     "era_dominance": 3.0790199802272373,
     "top_cut_rate": 0.2692307692307692,
     "consistency": 5.2,
-    "rank": 192
+    "rank": 192,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "437",
+    "best_tournament_name": "World Championships 2026",
+    "best_tournament_date": null
   },
   {
     "species": "okidogi",
@@ -3085,7 +3853,11 @@
     "era_dominance": 1.8088169766383724,
     "top_cut_rate": 0.4883720930232558,
     "consistency": 1.6862745098039216,
-    "rank": 193
+    "rank": 193,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "362",
+    "best_tournament_name": "Regional S\u00e3o Paulo",
+    "best_tournament_date": null
   },
   {
     "species": "lilligant",
@@ -3101,7 +3873,11 @@
     "era_dominance": 1.6324652120833996,
     "top_cut_rate": 0.7741935483870968,
     "consistency": 2.9523809523809526,
-    "rank": 194
+    "rank": 194,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "16",
+    "best_tournament_name": "Regional Bremen",
+    "best_tournament_date": null
   },
   {
     "species": "walking-wake",
@@ -3117,7 +3893,11 @@
     "era_dominance": 1.7778325358069635,
     "top_cut_rate": 0.36,
     "consistency": 0.9803921568627451,
-    "rank": 195
+    "rank": 195,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "395",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "jellicent",
@@ -3133,7 +3913,11 @@
     "era_dominance": 7.9405360672102345,
     "top_cut_rate": 0.42857142857142855,
     "consistency": 6.125,
-    "rank": 196
+    "rank": 196,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "225",
+    "best_tournament_name": "Regional Dallas, TX",
+    "best_tournament_date": null
   },
   {
     "species": "toxapex",
@@ -3149,7 +3933,11 @@
     "era_dominance": 2.9138289899016545,
     "top_cut_rate": 0.4864864864864865,
     "consistency": 2.3125,
-    "rank": 197
+    "rank": 197,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "433",
+    "best_tournament_name": "Special Event Lima",
+    "best_tournament_date": null
   },
   {
     "species": "blastoise",
@@ -3165,7 +3953,11 @@
     "era_dominance": 2.919686744428947,
     "top_cut_rate": 0.4444444444444444,
     "consistency": 7.2,
-    "rank": 198
+    "rank": 198,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "291",
+    "best_tournament_name": "Regional Santiago",
+    "best_tournament_date": null
   },
   {
     "species": "necrozma-dawn-wings",
@@ -3181,7 +3973,11 @@
     "era_dominance": 10.341861813326199,
     "top_cut_rate": 0.8518518518518519,
     "consistency": 13.5,
-    "rank": 199
+    "rank": 199,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "126",
+    "best_tournament_name": "Regional Hartford, CT",
+    "best_tournament_date": null
   },
   {
     "species": "scizor",
@@ -3197,7 +3993,11 @@
     "era_dominance": 1.9681943496822716,
     "top_cut_rate": 0.6875,
     "consistency": 3.84,
-    "rank": 200
+    "rank": 200,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "107",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "ogerpon",
@@ -3213,7 +4013,11 @@
     "era_dominance": 2.6043041487057126,
     "top_cut_rate": 0.4864864864864865,
     "consistency": 1.6818181818181819,
-    "rank": 201
+    "rank": 201,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "388",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "pawmot",
@@ -3229,7 +4033,11 @@
     "era_dominance": 1.7326653887053654,
     "top_cut_rate": 0.6666666666666666,
     "consistency": 1.5,
-    "rank": 202
+    "rank": 202,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "297",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "tauros-paldea-aqua",
@@ -3245,7 +4053,11 @@
     "era_dominance": 2.351553896728294,
     "top_cut_rate": 0.625,
     "consistency": 2.2222222222222223,
-    "rank": 203
+    "rank": 203,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "296",
+    "best_tournament_name": "Regional San Diego, CA",
+    "best_tournament_date": null
   },
   {
     "species": "weavile",
@@ -3261,7 +4073,11 @@
     "era_dominance": 1.779871247918114,
     "top_cut_rate": 0.8108108108108109,
     "consistency": 1.48,
-    "rank": 204
+    "rank": 204,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "106",
+    "best_tournament_name": "Special Event PE",
+    "best_tournament_date": null
   },
   {
     "species": "gyarados-mega",
@@ -3277,7 +4093,11 @@
     "era_dominance": 4.936227750784888,
     "top_cut_rate": 1.0,
     "consistency": 15.0,
-    "rank": 205
+    "rank": 205,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "45",
+    "best_tournament_name": "Special Event Singapore",
+    "best_tournament_date": null
   },
   {
     "species": "rotom-mow",
@@ -3293,7 +4113,11 @@
     "era_dominance": 14.51952744208412,
     "top_cut_rate": 0.3148148148148148,
     "consistency": 54.0,
-    "rank": 206
+    "rank": 206,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "53",
+    "best_tournament_name": "World Championships 2014",
+    "best_tournament_date": null
   },
   {
     "species": "chandelure",
@@ -3309,7 +4133,11 @@
     "era_dominance": 4.044228824659957,
     "top_cut_rate": 0.5333333333333333,
     "consistency": 7.5,
-    "rank": 207
+    "rank": 207,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "225",
+    "best_tournament_name": "Regional Dallas, TX",
+    "best_tournament_date": null
   },
   {
     "species": "tatsugiri-stretchy",
@@ -3325,7 +4153,11 @@
     "era_dominance": 1.461626365156916,
     "top_cut_rate": 0.7647058823529411,
     "consistency": 1.7,
-    "rank": 208
+    "rank": 208,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "296",
+    "best_tournament_name": "Regional San Diego, CA",
+    "best_tournament_date": null
   },
   {
     "species": "lycanroc-dusk",
@@ -3341,7 +4173,11 @@
     "era_dominance": 2.280550741732852,
     "top_cut_rate": 0.3055555555555556,
     "consistency": 3.0,
-    "rank": 209
+    "rank": 209,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "437",
+    "best_tournament_name": "World Championships 2026",
+    "best_tournament_date": null
   },
   {
     "species": "umbreon",
@@ -3357,7 +4193,11 @@
     "era_dominance": 2.3386988032532092,
     "top_cut_rate": 0.4827586206896552,
     "consistency": 2.4166666666666665,
-    "rank": 210
+    "rank": 210,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "201",
+    "best_tournament_name": "World Championships 2019",
+    "best_tournament_date": null
   },
   {
     "species": "solgaleo",
@@ -3373,7 +4213,11 @@
     "era_dominance": 2.492205250673159,
     "top_cut_rate": 0.696969696969697,
     "consistency": 1.8333333333333333,
-    "rank": 211
+    "rank": 211,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "123",
+    "best_tournament_name": "Regional Greensboro, NC",
+    "best_tournament_date": null
   },
   {
     "species": "basculegion-f",
@@ -3389,7 +4233,11 @@
     "era_dominance": 4.820778602974544,
     "top_cut_rate": 0.28125,
     "consistency": 1.0,
-    "rank": 212
+    "rank": 212,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "446",
+    "best_tournament_name": "Regional Nice",
+    "best_tournament_date": null
   },
   {
     "species": "raichu-alola",
@@ -3405,7 +4253,11 @@
     "era_dominance": 3.2762614615797885,
     "top_cut_rate": 1.0,
     "consistency": 7.666666666666667,
-    "rank": 213
+    "rank": 213,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "170",
+    "best_tournament_name": "Special Event Guatemala",
+    "best_tournament_date": null
   },
   {
     "species": "charizard-mega-x",
@@ -3421,7 +4273,11 @@
     "era_dominance": 5.07086133194802,
     "top_cut_rate": 1.0,
     "consistency": 5.333333333333333,
-    "rank": 214
+    "rank": 214,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "74",
+    "best_tournament_name": "Regional Charlotte, NC",
+    "best_tournament_date": null
   },
   {
     "species": "dialga",
@@ -3437,7 +4293,11 @@
     "era_dominance": 4.5704978462633346,
     "top_cut_rate": 0.7741935483870968,
     "consistency": 4.428571428571429,
-    "rank": 215
+    "rank": 215,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "49",
+    "best_tournament_name": "World Championships 2010",
+    "best_tournament_date": null
   },
   {
     "species": "necrozma-dusk-mane",
@@ -3453,7 +4313,11 @@
     "era_dominance": 6.931615274366019,
     "top_cut_rate": 0.625,
     "consistency": 12.0,
-    "rank": 216
+    "rank": 216,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "131",
+    "best_tournament_name": "Regional Bristol",
+    "best_tournament_date": null
   },
   {
     "species": "orthworm",
@@ -3469,7 +4333,11 @@
     "era_dominance": 3.393529418137493,
     "top_cut_rate": 0.8421052631578947,
     "consistency": 19.0,
-    "rank": 217
+    "rank": 217,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "311",
+    "best_tournament_name": "Special Event Torino",
+    "best_tournament_date": null
   },
   {
     "species": "klefki",
@@ -3485,7 +4353,11 @@
     "era_dominance": 0.8872712898666923,
     "top_cut_rate": 0.5357142857142857,
     "consistency": 2.3333333333333335,
-    "rank": 218
+    "rank": 218,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "312",
+    "best_tournament_name": "OCIC 2023, Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "iron-valiant",
@@ -3501,7 +4373,11 @@
     "era_dominance": 1.720982834376296,
     "top_cut_rate": 0.391304347826087,
     "consistency": 1.15,
-    "rank": 219
+    "rank": 219,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "358",
+    "best_tournament_name": "World Championships 2024",
+    "best_tournament_date": null
   },
   {
     "species": "sableye",
@@ -3517,7 +4393,11 @@
     "era_dominance": 1.7095020461442865,
     "top_cut_rate": 0.23333333333333334,
     "consistency": 2.142857142857143,
-    "rank": 220
+    "rank": 220,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "195",
+    "best_tournament_name": "Regional Bochum",
+    "best_tournament_date": null
   },
   {
     "species": "wo-chien",
@@ -3533,7 +4413,11 @@
     "era_dominance": 1.666238226815754,
     "top_cut_rate": 0.48,
     "consistency": 2.272727272727273,
-    "rank": 221
+    "rank": 221,
+    "best_tournament_rank": 5,
+    "best_tournament_id": "304",
+    "best_tournament_name": "Regional Hartford, CT",
+    "best_tournament_date": null
   },
   {
     "species": "thundurus-therian",
@@ -3549,7 +4433,11 @@
     "era_dominance": 1.888213834220404,
     "top_cut_rate": 1.0,
     "consistency": 2.2857142857142856,
-    "rank": 222
+    "rank": 222,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "192",
+    "best_tournament_name": "Korean Winter League 2018",
+    "best_tournament_date": null
   },
   {
     "species": "porygon-z",
@@ -3565,7 +4453,11 @@
     "era_dominance": 2.5913843751778103,
     "top_cut_rate": 1.0,
     "consistency": 23.0,
-    "rank": 223
+    "rank": 223,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "16",
+    "best_tournament_name": "Regional Bremen",
+    "best_tournament_date": null
   },
   {
     "species": "blaziken",
@@ -3581,7 +4473,11 @@
     "era_dominance": 1.4007154060917308,
     "top_cut_rate": 0.39285714285714285,
     "consistency": 1.8666666666666667,
-    "rank": 224
+    "rank": 224,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "151",
+    "best_tournament_name": "2015 Italy Nationals",
+    "best_tournament_date": null
   },
   {
     "species": "vanilluxe",
@@ -3597,7 +4493,11 @@
     "era_dominance": 3.472955974101737,
     "top_cut_rate": 0.4827586206896552,
     "consistency": 3.625,
-    "rank": 225
+    "rank": 225,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "144",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "articuno",
@@ -3613,7 +4513,11 @@
     "era_dominance": 2.6016004250098987,
     "top_cut_rate": 0.55,
     "consistency": 1.8181818181818181,
-    "rank": 226
+    "rank": 226,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "341",
+    "best_tournament_name": "Special Event Utrecht",
+    "best_tournament_date": null
   },
   {
     "species": "espathra",
@@ -3629,7 +4533,11 @@
     "era_dominance": 1.106014147000132,
     "top_cut_rate": 0.3103448275862069,
     "consistency": 1.6111111111111112,
-    "rank": 227
+    "rank": 227,
+    "best_tournament_rank": 4,
+    "best_tournament_id": "400",
+    "best_tournament_name": "Regional Frankfurt",
+    "best_tournament_date": null
   },
   {
     "species": "brambleghast",
@@ -3645,7 +4553,11 @@
     "era_dominance": 2.1484288066030093,
     "top_cut_rate": 0.8571428571428571,
     "consistency": 1.0,
-    "rank": 228
+    "rank": 228,
+    "best_tournament_rank": 5,
+    "best_tournament_id": "322",
+    "best_tournament_name": "Regional Pittsburgh",
+    "best_tournament_date": null
   },
   {
     "species": "reshiram",
@@ -3661,7 +4573,11 @@
     "era_dominance": 6.073062626803116,
     "top_cut_rate": 0.7619047619047619,
     "consistency": 10.5,
-    "rank": 229
+    "rank": 229,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "291",
+    "best_tournament_name": "Regional Santiago",
+    "best_tournament_date": null
   },
   {
     "species": "kingdra",
@@ -3677,7 +4593,11 @@
     "era_dominance": 1.688824677221706,
     "top_cut_rate": 0.5,
     "consistency": 2.2857142857142856,
-    "rank": 230
+    "rank": 230,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "262",
+    "best_tournament_name": "Italy Nationals 2013",
+    "best_tournament_date": null
   },
   {
     "species": "zoroark-hisui",
@@ -3693,7 +4613,11 @@
     "era_dominance": 3.302007630879013,
     "top_cut_rate": 0.3333333333333333,
     "consistency": 12.0,
-    "rank": 231
+    "rank": 231,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "418",
+    "best_tournament_name": "Regional Sydney",
+    "best_tournament_date": null
   },
   {
     "species": "camerupt",
@@ -3709,7 +4633,11 @@
     "era_dominance": 1.442102133801094,
     "top_cut_rate": 0.1111111111111111,
     "consistency": 1.35,
-    "rank": 232
+    "rank": 232,
+    "best_tournament_rank": 6,
+    "best_tournament_id": "446",
+    "best_tournament_name": "Regional Nice",
+    "best_tournament_date": null
   },
   {
     "species": "swampert-mega",
@@ -3725,7 +4653,11 @@
     "era_dominance": 3.511426856758214,
     "top_cut_rate": 1.0,
     "consistency": 4.333333333333333,
-    "rank": 233
+    "rank": 233,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "107",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "abomasnow",
@@ -3741,7 +4673,11 @@
     "era_dominance": 2.315280793151686,
     "top_cut_rate": 0.7222222222222222,
     "consistency": 4.5,
-    "rank": 234
+    "rank": 234,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "153",
+    "best_tournament_name": "Regional Rome",
+    "best_tournament_date": null
   },
   {
     "species": "zapdos-galar",
@@ -3757,7 +4693,11 @@
     "era_dominance": 2.141179516933629,
     "top_cut_rate": 0.38095238095238093,
     "consistency": 5.25,
-    "rank": 235
+    "rank": 235,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "417",
+    "best_tournament_name": "Special Event Auckland",
+    "best_tournament_date": null
   },
   {
     "species": "dracovish",
@@ -3773,7 +4713,11 @@
     "era_dominance": 7.256651951813193,
     "top_cut_rate": 0.28,
     "consistency": 1.0,
-    "rank": 236
+    "rank": 236,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "210",
+    "best_tournament_name": "OCIC 2020, Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "oranguru",
@@ -3789,7 +4733,11 @@
     "era_dominance": 1.9272078160534574,
     "top_cut_rate": 1.0,
     "consistency": 7.5,
-    "rank": 237
+    "rank": 237,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "68",
+    "best_tournament_name": "Regional Daytona Beach, FL",
+    "best_tournament_date": null
   },
   {
     "species": "lucario-mega",
@@ -3805,7 +4753,11 @@
     "era_dominance": 2.551484917299143,
     "top_cut_rate": 0.8571428571428571,
     "consistency": 1.4,
-    "rank": 238
+    "rank": 238,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "53",
+    "best_tournament_name": "World Championships 2014",
+    "best_tournament_date": null
   },
   {
     "species": "iron-moth",
@@ -3821,7 +4773,11 @@
     "era_dominance": 0.7001160089198938,
     "top_cut_rate": 0.47368421052631576,
     "consistency": 1.2666666666666666,
-    "rank": 239
+    "rank": 239,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "312",
+    "best_tournament_name": "OCIC 2023, Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "tauros-paldea-blaze",
@@ -3837,7 +4793,11 @@
     "era_dominance": 0.9773903883915945,
     "top_cut_rate": 0.5625,
     "consistency": 1.0666666666666667,
-    "rank": 240
+    "rank": 240,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "297",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "greninja",
@@ -3853,7 +4813,11 @@
     "era_dominance": 3.183327395527569,
     "top_cut_rate": 1.0,
     "consistency": 5.5,
-    "rank": 241
+    "rank": 241,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "107",
+    "best_tournament_name": "Special Event CL",
+    "best_tournament_date": null
   },
   {
     "species": "durant",
@@ -3869,7 +4833,11 @@
     "era_dominance": 6.804031726233884,
     "top_cut_rate": 0.42857142857142855,
     "consistency": 1.75,
-    "rank": 242
+    "rank": 242,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "226",
+    "best_tournament_name": "Regional Collinsville, IL",
+    "best_tournament_date": null
   },
   {
     "species": "kangaskhan",
@@ -3885,7 +4853,11 @@
     "era_dominance": 1.7708743108142477,
     "top_cut_rate": 0.55,
     "consistency": 3.3333333333333335,
-    "rank": 243
+    "rank": 243,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "2",
+    "best_tournament_name": "Regional Dortmund",
+    "best_tournament_date": null
   },
   {
     "species": "blaziken-mega",
@@ -3901,7 +4873,11 @@
     "era_dominance": 3.032061957176818,
     "top_cut_rate": 1.0,
     "consistency": 1.5714285714285714,
-    "rank": 244
+    "rank": 244,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "158",
+    "best_tournament_name": "Regional Hong Kong",
+    "best_tournament_date": null
   },
   {
     "species": "lapras",
@@ -3917,7 +4893,11 @@
     "era_dominance": 2.9501578455347435,
     "top_cut_rate": 0.4117647058823529,
     "consistency": 4.25,
-    "rank": 245
+    "rank": 245,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "154",
+    "best_tournament_name": "ECC 2015 VG Regionals",
+    "best_tournament_date": null
   },
   {
     "species": "calyrex",
@@ -3933,7 +4913,11 @@
     "era_dominance": 2.2756176393749885,
     "top_cut_rate": 0.6153846153846154,
     "consistency": 1.0,
-    "rank": 246
+    "rank": 246,
+    "best_tournament_rank": 4,
+    "best_tournament_id": "382",
+    "best_tournament_name": "Regional Rio de Janeiro",
+    "best_tournament_date": null
   },
   {
     "species": "goodra",
@@ -3949,7 +4933,11 @@
     "era_dominance": 1.614323696636024,
     "top_cut_rate": 1.0,
     "consistency": 4.4,
-    "rank": 247
+    "rank": 247,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "36",
+    "best_tournament_name": "Anaheim Open",
+    "best_tournament_date": null
   },
   {
     "species": "vikavolt",
@@ -3965,7 +4953,11 @@
     "era_dominance": 1.5915211939954779,
     "top_cut_rate": 1.0,
     "consistency": 1.0,
-    "rank": 248
+    "rank": 248,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "55",
+    "best_tournament_name": "Regional Dallas, TX",
+    "best_tournament_date": null
   },
   {
     "species": "sandy-shocks",
@@ -3981,7 +4973,11 @@
     "era_dominance": 1.5281071289321009,
     "top_cut_rate": 0.6428571428571429,
     "consistency": 14.0,
-    "rank": 249
+    "rank": 249,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "300",
+    "best_tournament_name": "Regional Vancouver, BC",
+    "best_tournament_date": null
   },
   {
     "species": "scizor-mega",
@@ -3997,7 +4993,11 @@
     "era_dominance": 2.4786922578322614,
     "top_cut_rate": 1.0,
     "consistency": 2.8,
-    "rank": 250
+    "rank": 250,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "154",
+    "best_tournament_name": "ECC 2015 VG Regionals",
+    "best_tournament_date": null
   },
   {
     "species": "eevee",
@@ -4013,7 +5013,11 @@
     "era_dominance": 1.4160122616694968,
     "top_cut_rate": 1.0,
     "consistency": 1.7777777777777777,
-    "rank": 251
+    "rank": 251,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "68",
+    "best_tournament_name": "Regional Daytona Beach, FL",
+    "best_tournament_date": null
   },
   {
     "species": "hippowdon",
@@ -4029,7 +5033,11 @@
     "era_dominance": 1.5411951808067315,
     "top_cut_rate": 0.25,
     "consistency": 1.0,
-    "rank": 252
+    "rank": 252,
+    "best_tournament_rank": 6,
+    "best_tournament_id": "195",
+    "best_tournament_name": "Regional Bochum",
+    "best_tournament_date": null
   },
   {
     "species": "toedscruel",
@@ -4045,7 +5053,11 @@
     "era_dominance": 1.9795720002309438,
     "top_cut_rate": 0.3125,
     "consistency": 1.8823529411764706,
-    "rank": 253
+    "rank": 253,
+    "best_tournament_rank": 8,
+    "best_tournament_id": "405",
+    "best_tournament_name": "Regional Lille",
+    "best_tournament_date": null
   },
   {
     "species": "accelgor",
@@ -4061,7 +5073,11 @@
     "era_dominance": 3.2218235905733117,
     "top_cut_rate": 0.875,
     "consistency": 2.6666666666666665,
-    "rank": 254
+    "rank": 254,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "102",
+    "best_tournament_name": "Special Event PY",
+    "best_tournament_date": null
   },
   {
     "species": "aerodactyl-mega",
@@ -4077,7 +5093,11 @@
     "era_dominance": 2.280190471149884,
     "top_cut_rate": 1.0,
     "consistency": 3.0,
-    "rank": 255
+    "rank": 255,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "157",
+    "best_tournament_name": "Special Event Taiwan",
+    "best_tournament_date": null
   },
   {
     "species": "rillaboom-gmax",
@@ -4093,7 +5113,11 @@
     "era_dominance": 3.4777512858082997,
     "top_cut_rate": 1.0,
     "consistency": 1.0,
-    "rank": 256
+    "rank": 256,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "279",
+    "best_tournament_name": "EUIC 2022, Frankfurt",
+    "best_tournament_date": null
   },
   {
     "species": "lycanroc",
@@ -4109,7 +5133,11 @@
     "era_dominance": 1.4141403012648017,
     "top_cut_rate": 0.5833333333333334,
     "consistency": 4.8,
-    "rank": 257
+    "rank": 257,
+    "best_tournament_rank": 6,
+    "best_tournament_id": "303",
+    "best_tournament_name": "Regional Portland, OR",
+    "best_tournament_date": null
   },
   {
     "species": "venusaur-gmax",
@@ -4125,7 +5153,11 @@
     "era_dominance": 3.0441274439189057,
     "top_cut_rate": 1.0,
     "consistency": 1.0,
-    "rank": 258
+    "rank": 258,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "279",
+    "best_tournament_name": "EUIC 2022, Frankfurt",
+    "best_tournament_date": null
   },
   {
     "species": "drampa",
@@ -4141,7 +5173,11 @@
     "era_dominance": 1.13968413948215,
     "top_cut_rate": 1.0,
     "consistency": 5.0,
-    "rank": 259
+    "rank": 259,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "54",
+    "best_tournament_name": "Regional San Jose, CA",
+    "best_tournament_date": null
   },
   {
     "species": "moltres",
@@ -4157,7 +5193,11 @@
     "era_dominance": 3.398523360928546,
     "top_cut_rate": 0.9333333333333333,
     "consistency": 15.0,
-    "rank": 260
+    "rank": 260,
+    "best_tournament_rank": 4,
+    "best_tournament_id": "197",
+    "best_tournament_name": "LAIC 2018",
+    "best_tournament_date": null
   },
   {
     "species": "registeel",
@@ -4173,7 +5213,11 @@
     "era_dominance": 1.8713615668527794,
     "top_cut_rate": 0.6,
     "consistency": 1.0,
-    "rank": 261
+    "rank": 261,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "350",
+    "best_tournament_name": "Players Cup 4 Global Finals",
+    "best_tournament_date": null
   },
   {
     "species": "darmanitan-galar",
@@ -4189,7 +5233,11 @@
     "era_dominance": 4.114297959666029,
     "top_cut_rate": 0.17647058823529413,
     "consistency": 1.7894736842105263,
-    "rank": 262
+    "rank": 262,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "278",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "ribombee",
@@ -4205,7 +5253,11 @@
     "era_dominance": 1.602056675645725,
     "top_cut_rate": 0.5714285714285714,
     "consistency": 3.5,
-    "rank": 263
+    "rank": 263,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "405",
+    "best_tournament_name": "Regional Lille",
+    "best_tournament_date": null
   },
   {
     "species": "comfey",
@@ -4221,7 +5273,11 @@
     "era_dominance": 0.7396100138973802,
     "top_cut_rate": 0.25,
     "consistency": 1.7142857142857142,
-    "rank": 264
+    "rank": 264,
+    "best_tournament_rank": 5,
+    "best_tournament_id": "359",
+    "best_tournament_name": "Special Event Bologna",
+    "best_tournament_date": null
   },
   {
     "species": "lopunny-mega",
@@ -4237,7 +5293,11 @@
     "era_dominance": 2.4887737296641785,
     "top_cut_rate": 0.5,
     "consistency": 2.0,
-    "rank": 265
+    "rank": 265,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "131",
+    "best_tournament_name": "Regional Bristol",
+    "best_tournament_date": null
   },
   {
     "species": "tinkaton",
@@ -4253,7 +5313,11 @@
     "era_dominance": 1.3802370143251812,
     "top_cut_rate": 0.5,
     "consistency": 4.0,
-    "rank": 266
+    "rank": 266,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "385",
+    "best_tournament_name": "Regional Monterrey",
+    "best_tournament_date": null
   },
   {
     "species": "florges",
@@ -4269,7 +5333,11 @@
     "era_dominance": 3.0589198229215406,
     "top_cut_rate": 1.0,
     "consistency": 13.0,
-    "rank": 267
+    "rank": 267,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "166",
+    "best_tournament_name": "Regional Perth",
+    "best_tournament_date": null
   },
   {
     "species": "inteleon",
@@ -4285,7 +5353,11 @@
     "era_dominance": 3.6303774518866234,
     "top_cut_rate": 0.5833333333333334,
     "consistency": 1.8461538461538463,
-    "rank": 268
+    "rank": 268,
+    "best_tournament_rank": 8,
+    "best_tournament_id": "216",
+    "best_tournament_name": "Regional Malm\u00f6",
+    "best_tournament_date": null
   },
   {
     "species": "exeggutor",
@@ -4301,7 +5373,11 @@
     "era_dominance": 1.3756375395676184,
     "top_cut_rate": 0.5,
     "consistency": 8.0,
-    "rank": 269
+    "rank": 269,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "51",
+    "best_tournament_name": "World Championships 2012",
+    "best_tournament_date": null
   },
   {
     "species": "butterfree",
@@ -4317,7 +5393,11 @@
     "era_dominance": 3.4728371948124317,
     "top_cut_rate": 0.07692307692307693,
     "consistency": 13.0,
-    "rank": 270
+    "rank": 270,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "216",
+    "best_tournament_name": "Regional Malm\u00f6",
+    "best_tournament_date": null
   },
   {
     "species": "lucario",
@@ -4333,7 +5413,11 @@
     "era_dominance": 0.9135382415764495,
     "top_cut_rate": 0.14285714285714285,
     "consistency": 2.3333333333333335,
-    "rank": 271
+    "rank": 271,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "65",
+    "best_tournament_name": "Regional Fort Wayne, IN",
+    "best_tournament_date": null
   },
   {
     "species": "kyurem-white",
@@ -4349,7 +5433,11 @@
     "era_dominance": 2.1794296811314275,
     "top_cut_rate": 0.8,
     "consistency": 1.5384615384615385,
-    "rank": 272
+    "rank": 272,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "285",
+    "best_tournament_name": "Regional Vancouver",
+    "best_tournament_date": null
   },
   {
     "species": "iron-boulder",
@@ -4365,7 +5453,11 @@
     "era_dominance": 0.8717749768560366,
     "top_cut_rate": 0.3333333333333333,
     "consistency": 4.5,
-    "rank": 273
+    "rank": 273,
+    "best_tournament_rank": 7,
+    "best_tournament_id": "385",
+    "best_tournament_name": "Regional Monterrey",
+    "best_tournament_date": null
   },
   {
     "species": "coalossal",
@@ -4381,7 +5473,11 @@
     "era_dominance": 2.111639795900688,
     "top_cut_rate": 0.8333333333333334,
     "consistency": 3.0,
-    "rank": 274
+    "rank": 274,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "288",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "zygarde",
@@ -4397,7 +5493,11 @@
     "era_dominance": 1.0309475468290452,
     "top_cut_rate": 1.0,
     "consistency": 2.0,
-    "rank": 275
+    "rank": 275,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "204",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "latias-mega",
@@ -4413,7 +5513,11 @@
     "era_dominance": 1.3372106852317995,
     "top_cut_rate": 1.0,
     "consistency": 5.0,
-    "rank": 276
+    "rank": 276,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "148",
+    "best_tournament_name": "Special Event Auckland",
+    "best_tournament_date": null
   },
   {
     "species": "iron-leaves",
@@ -4429,7 +5533,11 @@
     "era_dominance": 1.0059437208608946,
     "top_cut_rate": 0.2222222222222222,
     "consistency": 1.0,
-    "rank": 277
+    "rank": 277,
+    "best_tournament_rank": 10,
+    "best_tournament_id": "373",
+    "best_tournament_name": "Regional Birmingham",
+    "best_tournament_date": null
   },
   {
     "species": "eternatus",
@@ -4445,7 +5553,11 @@
     "era_dominance": 0.9609560155423845,
     "top_cut_rate": 0.42857142857142855,
     "consistency": 3.5,
-    "rank": 278
+    "rank": 278,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "375",
+    "best_tournament_name": "Special Event Seville",
+    "best_tournament_date": null
   },
   {
     "species": "scyther",
@@ -4461,7 +5573,11 @@
     "era_dominance": 1.0505197660742593,
     "top_cut_rate": 0.16666666666666666,
     "consistency": 1.0,
-    "rank": 279
+    "rank": 279,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "401",
+    "best_tournament_name": "Regional Monterrey",
+    "best_tournament_date": null
   },
   {
     "species": "virizion",
@@ -4477,7 +5593,11 @@
     "era_dominance": 1.698409922341404,
     "top_cut_rate": 0.625,
     "consistency": 2.6666666666666665,
-    "rank": 280
+    "rank": 280,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "77",
+    "best_tournament_name": "Regional Toronto",
+    "best_tournament_date": null
   },
   {
     "species": "gourgeist",
@@ -4493,7 +5613,11 @@
     "era_dominance": 2.687032796418642,
     "top_cut_rate": 1.0,
     "consistency": 1.5,
-    "rank": 281
+    "rank": 281,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "136",
+    "best_tournament_name": "Regional Sydney",
+    "best_tournament_date": null
   },
   {
     "species": "nidoking",
@@ -4509,7 +5633,11 @@
     "era_dominance": 1.1291922945718684,
     "top_cut_rate": 1.0,
     "consistency": 1.7142857142857142,
-    "rank": 282
+    "rank": 282,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "28",
+    "best_tournament_name": "OCIC 2018, Sydney",
+    "best_tournament_date": null
   },
   {
     "species": "ninetales",
@@ -4525,7 +5653,11 @@
     "era_dominance": 0.9186614199842609,
     "top_cut_rate": 0.5,
     "consistency": 1.7142857142857142,
-    "rank": 283
+    "rank": 283,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "424",
+    "best_tournament_name": "Regional Houston, TX",
+    "best_tournament_date": null
   },
   {
     "species": "stonjourner",
@@ -4541,7 +5673,11 @@
     "era_dominance": 0.6653425405705674,
     "top_cut_rate": 0.8333333333333334,
     "consistency": 6.0,
-    "rank": 284
+    "rank": 284,
+    "best_tournament_rank": 8,
+    "best_tournament_id": "315",
+    "best_tournament_name": "Regional Charlotte, NC",
+    "best_tournament_date": null
   },
   {
     "species": "decidueye-hisui",
@@ -4557,7 +5693,11 @@
     "era_dominance": 0.8745313148863645,
     "top_cut_rate": 0.2222222222222222,
     "consistency": 1.0,
-    "rank": 285
+    "rank": 285,
+    "best_tournament_rank": 14,
+    "best_tournament_id": "378",
+    "best_tournament_name": "Regional Joinville",
+    "best_tournament_date": null
   },
   {
     "species": "pyroar",
@@ -4573,7 +5713,11 @@
     "era_dominance": 0.858485495617173,
     "top_cut_rate": 0.42857142857142855,
     "consistency": 1.5555555555555556,
-    "rank": 286
+    "rank": 286,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "267",
+    "best_tournament_name": "German Nationals 2014",
+    "best_tournament_date": null
   },
   {
     "species": "altaria",
@@ -4589,7 +5733,11 @@
     "era_dominance": 0.847586918092906,
     "top_cut_rate": 0.6666666666666666,
     "consistency": 1.7142857142857142,
-    "rank": 287
+    "rank": 287,
+    "best_tournament_rank": 16,
+    "best_tournament_id": "441",
+    "best_tournament_name": "Regional Baltimore, MD",
+    "best_tournament_date": null
   },
   {
     "species": "weezing",
@@ -4605,7 +5753,11 @@
     "era_dominance": 1.535714313503337,
     "top_cut_rate": 0.8,
     "consistency": 2.5,
-    "rank": 288
+    "rank": 288,
+    "best_tournament_rank": 2,
+    "best_tournament_id": "351",
+    "best_tournament_name": "Players Cup 2 Global Finals",
+    "best_tournament_date": null
   },
   {
     "species": "latias",
@@ -4621,7 +5773,11 @@
     "era_dominance": 0.6293555723768611,
     "top_cut_rate": 0.5,
     "consistency": 3.0,
-    "rank": 289
+    "rank": 289,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "24",
+    "best_tournament_name": "Regional Sindelfingen",
+    "best_tournament_date": null
   },
   {
     "species": "yanmega",
@@ -4637,7 +5793,11 @@
     "era_dominance": 0.823089603051194,
     "top_cut_rate": 0.5,
     "consistency": 6.0,
-    "rank": 290
+    "rank": 290,
+    "best_tournament_rank": 8,
+    "best_tournament_id": "364",
+    "best_tournament_name": "Regional Louisville",
+    "best_tournament_date": null
   },
   {
     "species": "skeledirge",
@@ -4653,7 +5813,11 @@
     "era_dominance": 1.0685258704718592,
     "top_cut_rate": 1.0,
     "consistency": 3.3333333333333335,
-    "rank": 291
+    "rank": 291,
+    "best_tournament_rank": 9,
+    "best_tournament_id": "297",
+    "best_tournament_name": "Regional Liverpool",
+    "best_tournament_date": null
   },
   {
     "species": "liepard",
@@ -4669,7 +5833,11 @@
     "era_dominance": 1.5556156776004781,
     "top_cut_rate": 1.0,
     "consistency": 1.25,
-    "rank": 292
+    "rank": 292,
+    "best_tournament_rank": 1,
+    "best_tournament_id": "154",
+    "best_tournament_name": "ECC 2015 VG Regionals",
+    "best_tournament_date": null
   },
   {
     "species": "dracozolt",
@@ -4685,7 +5853,11 @@
     "era_dominance": 1.8194059261902824,
     "top_cut_rate": 0.5,
     "consistency": 6.0,
-    "rank": 293
+    "rank": 293,
+    "best_tournament_rank": 8,
+    "best_tournament_id": "195",
+    "best_tournament_name": "Regional Bochum",
+    "best_tournament_date": null
   },
   {
     "species": "slaking",
@@ -4701,7 +5873,11 @@
     "era_dominance": 0.7099100487097033,
     "top_cut_rate": 0.5,
     "consistency": 1.0,
-    "rank": 294
+    "rank": 294,
+    "best_tournament_rank": 26,
+    "best_tournament_id": "370",
+    "best_tournament_name": "Regional Lille",
+    "best_tournament_date": null
   },
   {
     "species": "chesnaught",
@@ -4717,7 +5893,11 @@
     "era_dominance": 0.5402218754152667,
     "top_cut_rate": 0.8,
     "consistency": 5.0,
-    "rank": 295
+    "rank": 295,
+    "best_tournament_rank": 5,
+    "best_tournament_id": "383",
+    "best_tournament_name": "Regional M\u00e9rida",
+    "best_tournament_date": null
   },
   {
     "species": "goodra-hisui",
@@ -4733,7 +5913,11 @@
     "era_dominance": 0.5771831023412951,
     "top_cut_rate": 0.2,
     "consistency": 1.6666666666666667,
-    "rank": 296
+    "rank": 296,
+    "best_tournament_rank": 10,
+    "best_tournament_id": "345",
+    "best_tournament_name": "Regional Brisbane",
+    "best_tournament_date": null
   },
   {
     "species": "vileplume",
@@ -4749,7 +5933,11 @@
     "era_dominance": 1.610612239540578,
     "top_cut_rate": 0.0,
     "consistency": 1.0,
-    "rank": 297
+    "rank": 297,
+    "best_tournament_rank": 53,
+    "best_tournament_id": "195",
+    "best_tournament_name": "Regional Bochum",
+    "best_tournament_date": null
   },
   {
     "species": "gliscor",
@@ -4765,7 +5953,11 @@
     "era_dominance": 0.6297267801915446,
     "top_cut_rate": 0.0,
     "consistency": 1.2,
-    "rank": 298
+    "rank": 298,
+    "best_tournament_rank": 26,
+    "best_tournament_id": "446",
+    "best_tournament_name": "Regional Nice",
+    "best_tournament_date": null
   },
   {
     "species": "silvally",
@@ -4781,7 +5973,11 @@
     "era_dominance": 1.510929714695198,
     "top_cut_rate": 0.4,
     "consistency": 1.1111111111111112,
-    "rank": 299
+    "rank": 299,
+    "best_tournament_rank": 8,
+    "best_tournament_id": "13",
+    "best_tournament_name": "Regional Birmingham",
+    "best_tournament_date": null
   },
   {
     "species": "giratina-origin",
@@ -4797,7 +5993,11 @@
     "era_dominance": 0.44761655125168803,
     "top_cut_rate": 0.4,
     "consistency": 1.0,
-    "rank": 300
+    "rank": 300,
+    "best_tournament_rank": 14,
+    "best_tournament_id": "395",
+    "best_tournament_name": "Regional Melbourne",
+    "best_tournament_date": null
   },
   {
     "species": "passimian",
@@ -4813,7 +6013,11 @@
     "era_dominance": 1.3675559502713985,
     "top_cut_rate": 0.16666666666666666,
     "consistency": 1.0,
-    "rank": 301
+    "rank": 301,
+    "best_tournament_rank": 31,
+    "best_tournament_id": "195",
+    "best_tournament_name": "Regional Bochum",
+    "best_tournament_date": null
   },
   {
     "species": "kleavor",
@@ -4829,7 +6033,11 @@
     "era_dominance": 0.45996910683069203,
     "top_cut_rate": 0.0,
     "consistency": 3.5,
-    "rank": 302
+    "rank": 302,
+    "best_tournament_rank": 16,
+    "best_tournament_id": "437",
+    "best_tournament_name": "World Championships 2026",
+    "best_tournament_date": null
   },
   {
     "species": "unown",
@@ -4845,7 +6053,11 @@
     "era_dominance": 1.0913855763171116,
     "top_cut_rate": 1.0,
     "consistency": 1.0,
-    "rank": 303
+    "rank": 303,
+    "best_tournament_rank": 8,
+    "best_tournament_id": "263",
+    "best_tournament_name": "German Nationals 2013",
+    "best_tournament_date": null
   },
   {
     "species": "meowstic",
@@ -4861,7 +6073,11 @@
     "era_dominance": 1.0160357318936488,
     "top_cut_rate": 0.6,
     "consistency": 5.0,
-    "rank": 304
+    "rank": 304,
+    "best_tournament_rank": 3,
+    "best_tournament_id": "26",
+    "best_tournament_name": "Special Event Prague",
+    "best_tournament_date": null
   },
   {
     "species": "lopunny",
@@ -4877,7 +6093,11 @@
     "era_dominance": 0.3292064443024797,
     "top_cut_rate": 0.0,
     "consistency": 2.5,
-    "rank": 305
+    "rank": 305,
+    "best_tournament_rank": 13,
+    "best_tournament_id": "441",
+    "best_tournament_name": "Regional Baltimore, MD",
+    "best_tournament_date": null
   },
   {
     "species": "skarmory",
@@ -4893,6 +6113,10 @@
     "era_dominance": 0.326953365125264,
     "top_cut_rate": 0.2,
     "consistency": 1.0,
-    "rank": 306
+    "rank": 306,
+    "best_tournament_rank": 31,
+    "best_tournament_id": "435",
+    "best_tournament_name": "Special Event Turin",
+    "best_tournament_date": null
   }
 ]
