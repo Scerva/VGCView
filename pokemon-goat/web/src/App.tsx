@@ -50,7 +50,7 @@ function AppInner() {
       <header className="site-header">
         <div className="site-header-inner">
           <NavLink to="/" className="site-logo">
-            <span style={{ fontWeight: 900, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>VGC</span><span style={{ fontWeight: 100, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>view</span>
+            <span style={{ fontWeight: 900, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>vgc</span><span style={{ fontWeight: 100, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>view</span>
           </NavLink>
           <nav className="site-nav">
             {links.map(({ label, to, end }) => (

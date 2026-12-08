@@ -322,7 +322,7 @@ export function Home() {
       {/* Hero */}
       <div className="home-hero">
         <h1 className="home-hero-title">
-          <span style={{ fontWeight: 900, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>VGC</span><span style={{ fontWeight: 100, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>view</span>
+          <span style={{ fontWeight: 900, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>vgc</span><span style={{ fontWeight: 100, fontFamily: "Helvetica Neue, Helvetica, Arial, sans-serif" }}>view</span>
         </h1>
         <p style={{ fontSize: 13, color: "var(--text2)", fontWeight: 300, marginTop: 10, maxWidth: 560, lineHeight: 1.75 }}>
           A statistical record of every Pokémon ever used in official VGC competition — ranked by career impact across{" "}
