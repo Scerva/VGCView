@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route, NavLink, useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useData } from "./hooks/useData";
 
 function ScrollToTop() {
@@ -18,6 +18,9 @@ import { TournamentPage } from "./pages/TournamentPage";
 
 function AppInner() {
   const { career, seasons, eras, meta, loading, error } = useData();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+  useEffect(() => { setMenuOpen(false); }, [location.pathname]);
 
   if (loading) {
     return (
@@ -62,11 +65,33 @@ function AppInner() {
             ))}
           </nav>
           <SearchBar species={career.map(c => c.species)} />
+          <button
+            className="hamburger"
+            aria-label="Menu"
+            onClick={() => setMenuOpen(o => !o)}
+          >
+            <span /><span /><span />
+          </button>
           {meta.synthetic && (
             <span className="badge badge-yellow">SYNTHETIC DATA</span>
           )}
         </div>
       </header>
+
+      {menuOpen && (
+        <nav className="mobile-nav">
+          {links.map(({ label, to, end }) => (
+            <NavLink
+              key={to}
+              to={to}
+              end={end}
+              className={({ isActive }) => `mobile-nav-link${isActive ? " active" : ""}`}
+            >
+              {label}
+            </NavLink>
+          ))}
+        </nav>
+      )}
 
       <ScrollToTop />
       <main className="site-main">
@@ -87,7 +112,7 @@ function AppInner() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AppInner />
     </BrowserRouter>
   );
