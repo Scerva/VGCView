@@ -266,10 +266,11 @@ export function Home() {
   const [hoveredPoint, setHoveredPoint]   = useState<TimelinePoint | null>(null);
   const [spriteSpecies, setSpriteSpecies] = useState("");
 
+  const BASE = import.meta.env.BASE_URL || "/";
   useEffect(() => {
-    fetch("/data/timeline.json").then(r => r.json()).then(setTimelineData).catch(console.error);
-    fetch("/data/career.json").then(r => r.json()).then(setCareer).catch(console.error);
-    fetch("/data/momentum.json").then(r => r.json()).then(setMomentum).catch(console.error);
+    fetch(`${BASE}data/timeline.json`).then(r => r.json()).then(setTimelineData).catch(console.error);
+    fetch(`${BASE}data/career.json`).then(r => r.json()).then(setCareer).catch(console.error);
+    fetch(`${BASE}data/momentum.json`).then(r => r.json()).then(setMomentum).catch(console.error);
   }, []);
 
   const onMouseMove = useCallback((e: React.MouseEvent) => {

@@ -11,13 +11,15 @@ import { SpectrumBar } from "../components/SpectrumBar";
 
 interface Props { seasons: SeasonEntry[]; career: CareerEntry[]; }
 
+const BASE = import.meta.env.BASE_URL || "/";
+
 let _colorsCache: Record<string, string> | null = null;
 
 function useSpeciesColors(): Record<string, string> {
   const [colors, setColors] = useState<Record<string, string>>(_colorsCache ?? {});
   useEffect(() => {
     if (_colorsCache) return;
-    fetch("/data/species_colors.json").then(r => r.json()).then((d: Record<string, string>) => {
+    fetch(`${BASE}data/species_colors.json`).then(r => r.json()).then((d: Record<string, string>) => {
       _colorsCache = d;
       setColors(d);
     }).catch(() => {});
@@ -135,7 +137,7 @@ function useTeammates(slug: string): TeammateEntry[] {
   const [data, setData] = useState<TeammateEntry[]>([]);
   useEffect(() => {
     if (_teammatesCache) { setData(_teammatesCache[slug] ?? []); return; }
-    fetch("/data/teammates.json").then(r => r.json()).then((d: Record<string, TeammateEntry[]>) => {
+    fetch(`${BASE}data/teammates.json`).then(r => r.json()).then((d: Record<string, TeammateEntry[]>) => {
       _teammatesCache = d;
       setData(d[slug] ?? []);
     }).catch(() => {});
@@ -147,7 +149,7 @@ function useH2H(slug: string): H2HEntry[] {
   const [data, setData] = useState<H2HEntry[]>([]);
   useEffect(() => {
     if (_h2hCache) { setData(_h2hCache[slug] ?? []); return; }
-    fetch("/data/h2h.json").then(r => r.json()).then((d: Record<string, H2HEntry[]>) => {
+    fetch(`${BASE}data/h2h.json`).then(r => r.json()).then((d: Record<string, H2HEntry[]>) => {
       _h2hCache = d;
       setData(d[slug] ?? []);
     }).catch(() => {});
@@ -165,7 +167,7 @@ function useIntroYear(slug: string): number | null {
       setYear(_speciesGenCache[slug] ?? null);
       return;
     }
-    fetch("/data/species_gen.json").then(r => r.json()).then((d: Record<string, number>) => {
+    fetch(`${BASE}data/species_gen.json`).then(r => r.json()).then((d: Record<string, number>) => {
       _speciesGenCache = d;
       setYear(d[slug] ?? null);
     }).catch(() => {});

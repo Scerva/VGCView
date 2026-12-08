@@ -15,9 +15,9 @@ export function SearchBar({ species }: Props) {
   const inputRef                    = useRef<HTMLInputElement>(null);
   const wrapRef                     = useRef<HTMLDivElement>(null);
 
-  // Load comprehensive species list
+  const BASE = import.meta.env.BASE_URL || "/";
   useEffect(() => {
-    fetch("/data/all_species.json").then(r => r.json()).then(setAllSpecies).catch(() => {});
+    fetch(`${BASE}data/all_species.json`).then(r => r.json()).then(setAllSpecies).catch(() => {});
   }, []);
 
   const hasData = new Set(species);

@@ -53,9 +53,10 @@ export function TournamentPage() {
     if (!id) return;
     setLoading(true);
 
+    const BASE = import.meta.env.BASE_URL || "/";
     Promise.all([
-      fetch("/data/tournaments.json").then(r => r.json()),
-      fetch(`/data/tournaments/${id}.json`).then(r => r.json()).catch(() => []),
+      fetch(`${BASE}data/tournaments.json`).then(r => r.json()),
+      fetch(`${BASE}data/tournaments/${id}.json`).then(r => r.json()).catch(() => []),
     ]).then(([allMeta, rows]) => {
       const found = (allMeta as TournamentMeta[]).find(t => t.id === id) ?? null;
       setMeta(found);
