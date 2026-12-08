@@ -47,7 +47,7 @@ function AppInner() {
       <header className="site-header">
         <div className="site-header-inner">
           <NavLink to="/" className="site-logo">
-            Poké<span>GOAT</span>
+            VGCView
           </NavLink>
           <nav className="site-nav">
             {links.map(({ label, to, end }) => (
